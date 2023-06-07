@@ -87,7 +87,7 @@ After unlocking Jenkins, the Customize Jenkins page appears. Here you can instal
   * Install suggested plugins - to install the recommended set of plugins, which are based on most common use cases.
   * Select plugins to install - to choose which set of plugins to initially install. When you first access the plugin selection page, the suggested plugins are selected by default.
 
-**NOTE** If you are not sure what plugins you need, choose Install suggested plugins. You can install (or remove) additional Jenkins plugins at a later point in time via the Manage Jenkins > Plugins page in Jenkins.
+**NOTE:** If you are not sure what plugins you need, choose Install suggested plugins. You can install (or remove) additional Jenkins plugins at a later point in time via the Manage Jenkins > Plugins page in Jenkins.
 
 #### Creating the first administrator user
 Finally, after customizing Jenkins with plugins, Jenkins asks you to create your first administrator user.
