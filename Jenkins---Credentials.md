@@ -1,6 +1,6 @@
 There are two sets of credentials needed for Jenkins to access/interface with GitHub.
 1. Credentials to access the repositories
-1. Credentials to interface with GitHub Hook/REST APIs
+1. Credentials to interface with GitHub;s Hook/REST APIs
 
 ### Repository credentials
 The Jenkins server is setup to use SSH Keys for accessing the repositories.  This involves the following steps
