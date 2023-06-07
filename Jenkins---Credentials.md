@@ -35,13 +35,13 @@ The Jenkins server is setup to use SSH Keys for accessing the repositories.  Thi
 2. Go to `Settings` under your account
 3. Select `SSH and GPG Keys`
 
-   <img src="https://github.com/johnttaylor/epc/assets/10332392/5fbe1d02-7c1f-4809-8824-bd2ee3b594d5" width=30% height=30%>
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/5fbe1d02-7c1f-4809-8824-bd2ee3b594d5" width=50% height=50%>
 
 4. Select `New SSH Key`
 
-   <img src="https://github.com/johnttaylor/epc/assets/10332392/d8d35f53-5ad2-44a1-95c7-36f03cee79d1" width=75% height=75%>
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/d8d35f53-5ad2-44a1-95c7-36f03cee79d1" width=100% height=100%>
 
 5. Fill in the `Title` field, set `Key type` field to `Authentication Key`, and copy the contents of your public key file into the `Key` Window, and click the `Add SSH Key` button.
 
-   <img src="https://github.com/johnttaylor/epc/assets/10332392/8bf12efb-d148-4a3c-bca7-67a2ef7e2be8" width=75% height=75%>
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/8bf12efb-d148-4a3c-bca7-67a2ef7e2be8" width=100% height=100%>
 
