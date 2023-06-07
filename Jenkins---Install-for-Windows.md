@@ -5,10 +5,10 @@ Install instructions for [Jenkins](https://www.jenkins.io/) on a Windows machine
    * Accept the default install options when running the installer.
 
 ### Download Jenkins installer
-* Download the [Windows installer](https://www.jenkins.io/download/#downloading-jenkins) for Jenkins 2.401.1 LTS and then run the Windows Installer to launch the the Installation Setup Wizard.  
+* Download the [Windows installer](https://www.jenkins.io/download/#downloading-jenkins) for Jenkins 2.401.1 LTS and then run the Windows Installer to launch the the Installation Setup Wizard. **NOTE** Jenkins will be installed as a Window Service.
 
 ### Installation Setup Wizard
-The steps below are copied from the Jenkins web site. Visit the Jenkins [web site](https://www.jenkins.io/doc/book/installing/) for latest upto date steps.
+The steps below are copied from the Jenkins web site. Visit the Jenkins [web site](https://www.jenkins.io/doc/book/installing/) for latest up to date steps.
 1. **Setup Wizard**
    * On opening the Windows Installer, an Installation Setup Wizard appears, Click Next on the Setup Wizard to start your installation
 
@@ -21,7 +21,7 @@ The steps below are copied from the Jenkins web site. Visit the Jenkins [web sit
        <img src="https://github.com/johnttaylor/epc/assets/10332392/d8ea4470-222e-4291-847f-3575bad196f7" width=50% height=50%>
 
 3. **Service login credentials**
-   * When Installing Jenkins, it is recommended to install and run Jenkins as an independent windows service using a local or domain user as it is much safer than running Jenkins using LocalSystem (Windows equivalent of root) which will grant Jenkins full access to your machine and services.
+   * When Installing Jenkins, it is recommended to install and run Jenkins as an independent windows service using a local or domain user as it is much safer than running Jenkins using Local System (Windows equivalent of root) which will grant Jenkins full access to your machine and services.
    * To run Jenkins service using a local or domain user, specify the domain user name and password with which you want to run Jenkins, click on Test Credentials to test your domain credentials and click on Next.
 
      <img src="https://github.com/johnttaylor/epc/assets/10332392/cce2ba05-436a-49b6-83e9-2d15ad0b8a63" width=50% height=50%>
