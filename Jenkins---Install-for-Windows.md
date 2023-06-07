@@ -55,6 +55,57 @@ The steps below are copied from the Jenkins web site. Visit the Jenkins [web sit
 
      <img src="https://github.com/johnttaylor/epc/assets/10332392/63a06349-c2f1-469b-ba28-d834cb14a5fd" width=50% height=50%>
 
+### Post-installation setup Wizard
+After downloading, installing and running Jenkins, the post-installation setup wizard begins.
+This setup wizard takes you through a few quick "one-off" steps to unlock Jenkins, customize it with plugins and create the first administrator user through which you can continue accessing Jenkins.
+
+#### Unlocking Jenkins
+When you first access a new Jenkins instance, you are asked to unlock it using an automatically-generated password.
+
+1. Browse to http://localhost:8080 (or whichever port you configured for Jenkins when installing it) and wait until the Unlock Jenkins page appears.
+   
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/5a0b630f-24b0-4304-9891-889b761510e9" width=50% height=50%>
+
+2. The initial Administrator password should be found under the Jenkins installation path (set at Step 2 in Jenkins Installation). For default installation location to `C:\Program Files\Jenkins`, a file called `initialAdminPassword` can be found under `C:\Program Files\Jenkins\secrets`. However, If a custom path for Jenkins installation was selected, then you should check that location for `initialAdminPassword` file.
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/e6c744c3-9d16-4146-93d0-fa4e175a34a3" width=50% height=50%>
+
+3. Open the highlighted file and copy the content of the `initialAdminPassword` file.
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/74942317-dfd9-4ea5-8050-9e2ce95f0a82" width=50% height=50%>
+
+4. On the Unlock Jenkins page, paste this password into the Administrator password field and click Continue.
+   * You can also access Jenkins logs in the jenkins.err.log file in your Jenkins directory specified during the installation.
+   * The Jenkins log file is another location (in the Jenkins home directory) where the initial password can also be obtained.
+
+      <img src="https://github.com/johnttaylor/epc/assets/10332392/b67cd82a-2fda-4996-86cd-53b76defd12d" width=50% height=50%>
+
+   This password must be entered in the setup wizard on new Jenkins installations before you can access Jenkins’s main UI. This password also serves as the default administrator account’s password (with username "admin") if you happen to skip the subsequent user-creation step in the setup wizard.
+
+#### Customizing Jenkins with plugins
+After unlocking Jenkins, the Customize Jenkins page appears. Here you can install any number of useful plugins as part of your initial setup. Click one of the two options shown:
+  * Install suggested plugins - to install the recommended set of plugins, which are based on most common use cases.
+  * Select plugins to install - to choose which set of plugins to initially install. When you first access the plugin selection page, the suggested plugins are selected by default.
+
+**NOTE** If you are not sure what plugins you need, choose Install suggested plugins. You can install (or remove) additional Jenkins plugins at a later point in time via the Manage Jenkins > Plugins page in Jenkins.
+
+#### Creating the first administrator user
+Finally, after customizing Jenkins with plugins, Jenkins asks you to create your first administrator user.
+1. When the Create First Admin User page appears, specify the details for your administrator user in the respective fields and click Save and Finish.
+2. When the Jenkins is ready page appears, click Start using Jenkins.
+   * This page may indicate Jenkins is almost ready! instead and if so, click Restart.
+   * If the page does not automatically refresh after a minute, use your web browser to refresh the page manually.
+3. If required, log in to Jenkins with the credentials of the user you just created and you are ready to start using Jenkins!
+
+
+
+
+
+
+
+
+
+
 
 
 
