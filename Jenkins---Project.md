@@ -12,3 +12,9 @@ A Jenkins folder is created to group the above build to together.  To create a f
 After the folder has been created, the dashboard view in Jenkins should look like similar to the screenshot below:
 
 ![image](https://github.com/johnttaylor/epc/assets/10332392/c770ff2e-68f0-4f91-8959-8ea7bd0d3c27)
+
+## Create a Jenkins Project
+1. Navigate to the Project folder, e.g. `Dashboard->GM6000`
+1. Click `New item` in the left hand menu, enter the project name (e.g. CI Build) and select `Freestyle project` and click the 'OK' button
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/ef89a9dc-bdc1-43fb-b86b-51116d1ee203)
