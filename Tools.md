@@ -1,4 +1,4 @@
-The following tools are required/used to when developing the software for the GM6000
+The following tools are required/used to when developing the software for the GM6000.  See the [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment) for install instructions.
 
 | Tool  | Vendor | Version |Notes |
 | ----- | ------ | ------ | ------ |
