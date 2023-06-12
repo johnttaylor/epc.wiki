@@ -49,3 +49,5 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
 
 
+## Set starting Build Number
+1. Set the starting build to `1000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
