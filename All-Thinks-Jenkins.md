@@ -5,4 +5,5 @@ Install, configuration, job construction, etc for the Jenkins CI build server
   * [SSH Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---SSH-Credentials)    
   * [PAT Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---PAT-Credentials)    
 * [System and Plugin](https://github.com/johnttaylor/epc/wiki/Jenkins---System-and-Plugin-Configuration)
+* [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
 * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
