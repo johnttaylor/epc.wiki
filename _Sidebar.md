@@ -1,4 +1,6 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
+  * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
+  * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
     * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
