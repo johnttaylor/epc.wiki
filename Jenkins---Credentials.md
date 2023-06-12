@@ -45,4 +45,30 @@ The Jenkins server is setup to use SSH Keys for accessing the repositories.  Thi
 
    <img src="https://github.com/johnttaylor/epc/assets/10332392/8bf12efb-d148-4a3c-bca7-67a2ef7e2be8" width=100% height=100%>
 
-### Update Jenkins with Priv
+
+### Update Jenkins with the private key
+1. Select `Manage Jenkins`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/134e8b97-9f3f-4c3c-b161-99ae92d753cb" width=75% height=75%>
+
+2. Select `System Configuration->Credentials`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/9c69078e-8fbd-4659-9e8d-42476f0911dd" width=75% height=75%>
+
+3. Click `System` 
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/e53e1db3-f6bc-4a5d-aad0-6ce71052a141" width=75% height=75%>
+
+4. Click `Global credentials (unrestricted)`  
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/78f9a011-7a3b-4b54-9d51-994c3499bb55" width=75% height=75%>
+
+5. Click `Add Credentials`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/fd533b17-1a36-48ea-ae69-5791a804f72f" width=75% height=75%>
+
+6. Enter SSH Private Key.
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/5969d7f9-8b98-41c2-8a3f-d650c7be8b5e" width=75% height=75%>
+
+
