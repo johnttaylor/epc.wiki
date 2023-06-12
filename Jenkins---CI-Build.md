@@ -31,6 +31,11 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 
 ## Build Steps
-**Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.
+**Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
 1. Click the `Add build step` button and select `Execute Windows batch command`
-2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project.
+2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project. For more details see [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/2e1e486e-3cb3-4f4a-8964-370e0cd79a74)
+
+## Post Build Actions
+### 
