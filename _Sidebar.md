@@ -5,4 +5,8 @@
       * [SSH Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---SSH-Credentials)    
       * [PAT Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---PAT-Credentials)    
     * [System and Plugin](https://github.com/johnttaylor/epc/wiki/Jenkins---System-and-Plugin-Configuration)
+    * [Projects](https://github.com/johnttaylor/epc/wiki/Jenkins---Project)
+      * [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) 
+      * [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) 
+      * [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build) 
     * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
