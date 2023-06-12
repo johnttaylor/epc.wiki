@@ -1,1 +1,1 @@
-Blah
+Instruction for setting up and configuring the developer environment.  Unless explicitly callout - these instruction apply to setting up the environment for the build server.
