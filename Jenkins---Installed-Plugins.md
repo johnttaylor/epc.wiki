@@ -3,6 +3,7 @@ The following plugins were manually installed after running the Jenkins install 
 * [Email Extension PluginVersion2.97](https://plugins.jenkins.io/email-ext) 
 * [GitHub Integration PluginVersion0.5.0](https://plugins.jenkins.io/github-pullrequest)
 * [GitHub pluginVersion1.37.1](https://plugins.jenkins.io/github) 
+* [Mailer PluginVersion457.v3f72cb_e015e5](https://plugins.jenkins.io/mailer) 
 * [Next Build Number PluginVersion1.8](https://plugins.jenkins.io/next-build-number) 
 * [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
 
