@@ -24,9 +24,10 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    ![image](https://github.com/johnttaylor/epc/assets/10332392/bcc54b6a-6be0-4ff1-ab66-34f741065a07)
 
 ## Build Environment
+1. Select `Add timestamps to the Console Output`
 1. Select `Terminate a build if it's stuck` and set the timeout to `60` minutes
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/9923c302-217d-420f-a800-41ef81f5bbce)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/97374287-9302-4997-a6a7-1bd99253aa48)
 
 
 ## Build Steps
