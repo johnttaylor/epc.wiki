@@ -1,4 +1,37 @@
-The following plugins are installed on the Jenkins server.  Note: **Many** of these plugins are not utilized.
+The following plugins were manually installed after running the Jenkins install Wizards
+* [Build TimeoutVersion1.31](https://plugins.jenkins.io/build-timeout) 
+* [Email Extension PluginVersion2.97](https://plugins.jenkins.io/email-ext) 
+* [GitHub Integration PluginVersion0.5.0](https://plugins.jenkins.io/github-pullrequest)
+* [GitHub pluginVersion1.37.1](https://plugins.jenkins.io/github) 
+* [Next Build Number PluginVersion1.8](https://plugins.jenkins.io/next-build-number) 
+* [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
+
+* [SCM API PluginVersion672.v64378a_b_20c60](https://plugins.jenkins.io/scm-api) 
+
+* [Script Security PluginVersion1251.vfe552ed55f8d](https://plugins.jenkins.io/script-security) 
+
+* [SnakeYAML API PluginVersion1.33-95.va_b_a_e3e47b_fa_4](https://plugins.jenkins.io/snakeyaml-api) 
+
+* [SSH Build Agents pluginVersion2.877.v365f5eb_a_b_eec](https://plugins.jenkins.io/ssh-slaves) 
+
+* [SSH Credentials PluginVersion305.v8f4381501156](https://plugins.jenkins.io/ssh-credentials) 
+
+* [SSH serverVersion3.303.vefc7119b_ec23](https://plugins.jenkins.io/sshd) 
+
+* [Structs PluginVersion324.va_f5d6774f3a_d](https://plugins.jenkins.io/structs) 
+
+* [TimestamperVersion1.25](https://plugins.jenkins.io/timestamper) 
+
+* [Token Macro PluginVersion359.vb_cde11682e0c](https://plugins.jenkins.io/token-macro) 
+
+* [Trilead API PluginVersion2.84.v72119de229b_7](https://plugins.jenkins.io/trilead-api) 
+
+* [Variant PluginVersion59.vf075fe829ccb](https://plugins.jenkins.io/variant) 
+
+* [Workspace Cleanup PluginVersion0.45](https://plugins.jenkins.io/ws-cleanup)
+
+
+The following plugins are **ALL** of installed on the Jenkins server.  Note: **Many** of these plugins are not utilized.
 
 * [Ant PluginVersion487.vd79d090d4ea_e](https://plugins.jenkins.io/ant)
 * [Apache HttpComponents Client 4.x API PluginVersion4.5.14-150.v7a_b_9d17134a_5](https://plugins.jenkins.io/apache-httpcomponents-client-4-api) 
