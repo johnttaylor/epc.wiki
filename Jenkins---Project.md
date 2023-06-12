@@ -1,7 +1,7 @@
 At a minimum 3 Jenkins _projects_ are created.  These projects are:
-* CI Build project that builds Pull Requests.  The CI build is triggered when a PR is submitted and when a PR has new commit.
-* Develop branch project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to develop.
-* Main branch project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to main.
+* [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) project that builds Pull Requests.  The CI build is triggered when a PR is submitted and when a PR has new commit.
+* [Develop branch](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to develop.
+* [Main branch](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build)  project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to main.
 
 ## Project Folder
 A Jenkins folder is created to group the above build to together.  To create a folder, click `Dashboard->New item', enter the folder name and then select `Folder` and click the `OK` button.
