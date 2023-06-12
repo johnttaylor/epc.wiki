@@ -33,4 +33,4 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 ### TBD...
 
 ## Set starting Build Number
-1. Set the starting build to `2000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
+1. Set the starting build to `3000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
