@@ -1,12 +1,35 @@
-# Create a Jenkins Project
-1. Navigate to the Project folder, e.g. `Dashboard->GM6000`
-1. Click `New item` in the left hand menu, enter the project name (e.g. CI Build) and select `Freestyle project` and click the 'OK' button
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/ef89a9dc-bdc1-43fb-b86b-51116d1ee203)
-
 # Configure to build Pull Requests
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
+## GitHub Project 
+**Note:** This is not a GitHub Repo.
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
    
    ![image](https://github.com/johnttaylor/epc/assets/10332392/93231c3e-2c68-40d9-b176-4bab20341d6d)
+
+## Source Code Management
+1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to `**`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/4ebcf0d9-a706-49a2-b814-68732ead8b02)
+
+## Build Triggers
+**Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
+
+1. Select `GitHub Pull Request` with the following options
+   * `Hooks plus Cron with Persisted Data`
+   * Crontab line set to: `H/2 * * * *`
+   * Trigger Events: `Pull Request Opened`, `Commit Changed`
+   * Accept the default `Experimental` options
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/bcc54b6a-6be0-4ff1-ab66-34f741065a07)
+
+## Build Environment
+1. Select `Terminate a build if it's stuck` and set the timeout to `60` minutes
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/9923c302-217d-420f-a800-41ef81f5bbce)
+
+
+## Build Steps
+**Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.
+1. Click the `Add build step` button and select `Execute Windows batch command`
+2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project.
