@@ -2,7 +2,6 @@
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## GitHub Project 
-**Note:** This is not a GitHub Repo.
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
    
    ![image](https://github.com/johnttaylor/epc/assets/10332392/93231c3e-2c68-40d9-b176-4bab20341d6d)
