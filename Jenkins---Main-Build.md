@@ -1,1 +1,36 @@
-d
+# Configure to build the `main` branch
+Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/b88c4f9a-f1e5-4f22-a581-5f5a78afe8a6)
+
+
+_Note:_ Only the configuration that is **different** from the CI build is shown.
+
+## Source Code Management
+1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to **`refs/heads/main`**
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/e96121ed-6dab-4e79-b2ea-70c7edd2415e)
+
+## Build Triggers
+**Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
+
+1. Select `GitHub Branches` with the following options
+   * `Hooks plus Cron with Persisted Data`
+   * Crontab line set to: `H/2 * * * *`
+   * Trigger Events: `Hash Changed`
+   * Accept the default `Experimental` options
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/d6748339-8607-4871-af10-52a9f7369fb9)
+
+## Build Steps
+**Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
+1. Click the `Add build step` button and select `Execute Windows batch command`
+2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` and the keyword `MAIN` to the script.  The `MAIN` keyword is used to inform the batch/script file that the build is for the main branch.
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/c94b0e41-81b1-4fc0-b21e-89deaa676611)
+
+## Post Build Actions
+### TBD...
+
+## Set starting Build Number
+1. Set the starting build to `2000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
