@@ -9,6 +9,7 @@
       * [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) 
       * [Develop Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) 
       * [Main Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build) 
+    * [GitHub Integration](https://github.com/johnttaylor/epc/wiki/Jenkins---GitHub-Branch-Integration)
     * [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
     * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
 
