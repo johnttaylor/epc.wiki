@@ -37,4 +37,15 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    ![image](https://github.com/johnttaylor/epc/assets/10332392/2e1e486e-3cb3-4f4a-8964-370e0cd79a74)
 
 ## Post Build Actions
-### 
+### GitHub PR: set PR status
+1. Click `Add post-build action` and select `GitHub PR: set PR status`.  Accept all of the default options.
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/a9961835-cba0-493d-9e13-9304eef5a845)
+
+### E-mail Notification
+1. Click `Add post-build action` and select `E-mail Notification`.  
+2. Enter the email address of the technical lead and select `Send e-mail for every unstable build` and `Send separate e-mails to individual who broke the build` options
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
+
+
