@@ -3,7 +3,7 @@ At a minimum 3 Jenkins _projects_ are created.  These projects are:
 * Develop branch project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to develop.
 * Main branch project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to main.
 
-A Jenkins organizational folder is created to group the above build to together.  To create a folder, click `Dashboard->New item', enter the folder name and then select `Folder` and click the `OK` button.
+A Jenkins folder is created to group the above build to together.  To create a folder, click `Dashboard->New item', enter the folder name and then select `Folder` and click the `OK` button.
 
 ![image](https://github.com/johnttaylor/epc/assets/10332392/8db446b0-ba9f-47bc-a7b5-985bd382a251)
 
