@@ -12,8 +12,8 @@ The following tools are required/used to when developing the software for the GM
 | [SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) | [Peter Mueller](https://www.sinelabore.de/doku.php/wiki/terms_of_use) | 6.0.2 | |
 | Visual Studio | | | |
 | MingGW64 | | | |
-| STM32 Cube IDE | | 1.12.0 | |
-| STM32 Cube MX | | 6.8.0| |
+| [STM32 Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html) |[ST Microelectronics](https://www.st.com/content/st_com/en.html) | 1.12.0 | |
+| [STM32 Cube MX](https://www.st.com/en/development-tools/stm32cubemx.html) | [ST Microelectronics](https://www.st.com/content/st_com/en.html)| 6.8.0| |
 | [JLink](https://www.segger.com/downloads/jlink/) | [Segger](https://www.segger.com/) | v7.86h |
 | [Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) | [Segger](https://www.segger.com/) | v3.20c| |
 | [SystemView](https://www.segger.com/downloads/systemview/) | [Segger](https://www.segger.com/) | v3.50a | |
