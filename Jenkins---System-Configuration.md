@@ -1,1 +1,0 @@
-Jenkins and plugins are configure
