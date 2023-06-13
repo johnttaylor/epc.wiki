@@ -1,5 +1,7 @@
 The following tools are required for developing software for the GM6000.  In general the default install options are selected used - unless otherwise called out.
 
+**NOTE:** See this [page](https://github.com/johnttaylor/epc/wiki/Tools) for the canonical version of each tool being installed.
+
 ## Python
 1. Click [here](https://www.microsoft.com/en-us/p/python-311/9nrwmjp3717k) and then select the `Get in Store App` button the right to install Python using the Microsoft Store.  
    * Install version 3.11
