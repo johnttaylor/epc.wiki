@@ -3,10 +3,24 @@ The following tools are required for developing software for the GM6000.  All of
 **NOTE:** See this [page](https://github.com/johnttaylor/epc/wiki/Tools) for the canonical version of each tool being installed.
 
 ## STM32 Cube IDE
+The IDE is only needed if you plan on programming and debugging the Nucleo-F413ZH development board using the ST tools.  Note: The recommendation is to **Segger tools** (J-Link & Ozone) instead of the ST tools.
 
-[STM32 Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html) 
-[STM32 Cube MX](https://www.st.com/en/development-tools/stm32cubemx.html) 
-[JLink](https://www.segger.com/downloads/jlink/)
+1. Download the installer from [here](https://www.st.com/en/development-tools/stm32cubeide.html) and run the installer
+1. Accept the default install options.
+
+## STM32 Cube MX
+This GUI application is used for the low-level MCU configuration, i.e. it is needed when creating and updating the BSPs for the target hardware
+
+1. Download the installer from [here](https://www.st.com/en/development-tools/stm32cubemx.html) and run the installer
+1. Accept the default install options.
+
+## Segger J-Link tools
+Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on-board ST-LINK chip on the Nucleo-F413ZH can be reprogrammed to be compatible with the Segger tools.
+
+1. Download the J-Link tool suite from [here](https://www.segger.com/downloads/jlink/) and run the installer
+1. Accept the default install options.
+2. Download the 'ST-LINK Converter` application from [here](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/)
+
 [Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) 
 [SystemView](https://www.segger.com/downloads/systemview/) 
 [Cadifra UML Editor](https://www.cadifra.com/) 
