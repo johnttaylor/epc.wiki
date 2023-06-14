@@ -17,7 +17,7 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 2. Run the installer and accept the default install options
 3. Add the Doxygen executable (e.g. `C:\Program Files\doxygen\bin\doxygen.exe`) to the Windows command path.
 
-**Note:** Doxygen has the following dependencies
+**Note:** How Doxygen is used requires the additional tools to be installed
   * Graphviz - for drawing directed graphs
   * Microsoft Help Compiler - for compiling all of the HTML pages into a single `.chm` Windows help file.
 
