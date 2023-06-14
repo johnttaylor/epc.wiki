@@ -1,4 +1,4 @@
-The following tools are required for developing software for the GM6000.  In general the default install options are selected used - unless otherwise called out.
+The following tools are required for developing software for the GM6000.  All of these tools should be installed on the **build server** and the developers' PC
 
 **NOTE:** See this [page](https://github.com/johnttaylor/epc/wiki/Tools) for the canonical version of each tool being installed.
 
