@@ -17,6 +17,8 @@ This GUI application is used for the low-level MCU configuration, i.e. it is nee
 ## Segger J-Link tools
 Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on-board ST-LINK chip on the Nucleo-F413ZH can be reprogrammed to be compatible with the Segger tools.
 
+**Note:** If you plan on using the ST tools for programming and debugging - you skip install all of the Segger tools
+
 1. Download the J-Link tool suite from [here](https://www.segger.com/downloads/jlink/) and run the installer
 1. Accept the default install options.
 1. Download the 'ST-LINK Re-flash Utility` application from [here](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/)
@@ -27,7 +29,11 @@ Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on
 1. Accept the default install options.
 
 ## Segger SystemView
+SystemView is a real-time recording and visualization tool for embedded systems that reveals the true runtime behavior of an application.  Or said another way, it is handy-dandy tool for evaluating and troubleshooting CPU usage and performance.
 
-[SystemView](https://www.segger.com/downloads/systemview/) 
+1. Download Ozone from [here](https://www.segger.com/downloads/systemview/) 
+1. Accept the default install options.
+
+
 [Cadifra UML Editor](https://www.cadifra.com/) 
 [SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
