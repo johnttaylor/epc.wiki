@@ -19,9 +19,15 @@ Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on
 
 1. Download the J-Link tool suite from [here](https://www.segger.com/downloads/jlink/) and run the installer
 1. Accept the default install options.
-2. Download the 'ST-LINK Converter` application from [here](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/)
+1. Download the 'ST-LINK Re-flash Utility` application from [here](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/)
+1. Follow the instruction on the Segger web site to re-flash the ST-LINK chip on your Nucleo-F413ZH development board for use with the Segger tools.
 
-[Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) 
+## Segger Ozone Debugger
+1. Download Ozone from [here](https://www.segger.com/downloads/jlink/#Ozone) 
+1. Accept the default install options.
+
+## Segger SystemView
+
 [SystemView](https://www.segger.com/downloads/systemview/) 
 [Cadifra UML Editor](https://www.cadifra.com/) 
 [SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
