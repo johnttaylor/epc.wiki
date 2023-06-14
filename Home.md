@@ -2,6 +2,7 @@
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
     * [Install Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Tools)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
+      * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
     * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
