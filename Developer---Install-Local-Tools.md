@@ -47,4 +47,6 @@ The SinelaboreRT application auto-generates code for State Machines that where d
 
 1. SinelaboreRT is JAVA application and requires the Java runtime environment version 11 or higher. 
    * If JAVA is not already installed (or an older version is installed) - download and install JAVA from [here](https://jdk.java.net).
-1. Download SinelaboreRT from [here](https://www.sinelabore.de/doku.php/start) 
+1. Download SinelaboreRT from [here](https://www.sinelabore.de/doku.php/start).
+1. Follow the instruction on the web page for installing SinelaboreRT.  There are two options for installing under Windows.
+1. Place the purchased license file in the same directory as the `codegen.jar` JAR file.
