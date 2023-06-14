@@ -1,4 +1,5 @@
-1. Download the Windows client for git from [here](https://git-scm.com/downloads) 
+1. Download the Windows client for git from [here](https://git-scm.com/downloads) and the run the installer
+
 1. Accept the default options for the `Select Components` page
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b5d26dab-36e7-4f2f-b8cb-15dcadfb7ac4)
