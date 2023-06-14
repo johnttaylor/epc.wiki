@@ -31,9 +31,18 @@ Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on
 ## Segger SystemView
 SystemView is a real-time recording and visualization tool for embedded systems that reveals the true runtime behavior of an application.  Or said another way, it is handy-dandy tool for evaluating and troubleshooting CPU usage and performance.
 
-1. Download Ozone from [here](https://www.segger.com/downloads/systemview/) 
+1. Download SystemView from [here](https://www.segger.com/downloads/systemview/) 
 1. Accept the default install options.
 
+## Cadifra UML Editor
+The Cadifra tool is used for drawing State Machine diagrams that are then converted to source code using the SinelaboreRT application.  
+* Cadifra is *not* a free tool - a license is required.  The Cadifra tools is **only** required when creating and edit State Machine diagrams that subsequently use the SinelaboreRT application for code generation.
 
-[Cadifra UML Editor](https://www.cadifra.com/) 
+1. Download SystemView from [here][(https://www.cadifra.com/) 
+1. Accept the default install options.
+1. Place the purchased license file in the same directory as the `Cadrifa.exe` executable.
+
+## SinelaboreRT UML State Diagrams
+The SinelaboreRT application auto-generates code for State Machines that where drawn using UML notation.  SinelaboreRT supports numerous tools for drawing the diagrams - for our usage we use the Cadifra tool.
+1. 
 [SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
