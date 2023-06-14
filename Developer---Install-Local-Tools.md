@@ -44,5 +44,7 @@ The Cadifra tool is used for drawing State Machine diagrams that are then conver
 
 ## SinelaboreRT UML State Diagrams
 The SinelaboreRT application auto-generates code for State Machines that where drawn using UML notation.  SinelaboreRT supports numerous tools for drawing the diagrams - for our usage we use the Cadifra tool.
-1. 
-[SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
+
+1. SinelaboreRT is JAVA application and requires the Java runtime environment version 11 or higher. 
+   * If JAVA is not already installed (or an older version is installed) - download and install JAVA from [here](https://jdk.java.net).
+1. Download SinelaboreRT from [here](https://www.sinelabore.de/doku.php/start) 
