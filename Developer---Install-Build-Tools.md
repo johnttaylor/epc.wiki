@@ -30,6 +30,9 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 2. Run the installer and accept the default options
    * You will see a message that you "already have a newer version of HTML Help". **Ignore this message.** This message refers to the run-time components for displaying HTML Help on Windows, and on current computers the existing runtimes are always newer than those in the HTML Help Workshop package.
 
+## MinGW-w64 Compiler (aka GCC for Windows)
+Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions
+
 ## Visual Studio.
 1. Download the Visual Studio Installer from [here](https://visualstudio.microsoft.com/downloads/) and then launch the installer.
 
@@ -42,14 +45,3 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 
      ![image](https://github.com/johnttaylor/epc/assets/10332392/eb93afb4-8d7f-48ec-9d65-99336c16e610)
 
-## MinGW-w64 Compiler (aka GCC for Windows)
-Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions
-
-
-[STM32 Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html) 
-[STM32 Cube MX](https://www.st.com/en/development-tools/stm32cubemx.html) 
-[JLink](https://www.segger.com/downloads/jlink/)
-[Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) 
-[SystemView](https://www.segger.com/downloads/systemview/) 
-[Cadifra UML Editor](https://www.cadifra.com/) 
-[SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
