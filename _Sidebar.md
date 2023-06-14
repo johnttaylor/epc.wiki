@@ -1,6 +1,6 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
-    * [Install Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Tools-for-Building)
+    * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Tools-for-Building)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
   * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
