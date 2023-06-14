@@ -30,12 +30,45 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 2. Run the installer and accept the default options
    * You will see a message that you "already have a newer version of HTML Help". **Ignore this message.** This message refers to the run-time components for displaying HTML Help on Windows, and on current computers the existing runtimes are always newer than those in the HTML Help Workshop package.
 
-[Cadifra UML Editor](https://www.cadifra.com/) 
-[SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
-[Visual Studio, Community edition](https://visualstudio.microsoft.com/downloads/)
-[MinGW-w64](https://jmeubank.github.io/tdm-gcc/download/)
+## Visual Studio.
+1. Download the Visual Studio Installer from [here](https://visualstudio.microsoft.com/downloads/) and then launch the installer.
+
+1. At minimum, the following options should be selected:
+   * .NET desktop development
+     
+     ![image](https://github.com/johnttaylor/epc/assets/10332392/f138f3a5-80d8-4c72-a99b-86324094eb1c)
+
+   * Desktop developmment with C++
+
+     ![image](https://github.com/johnttaylor/epc/assets/10332392/eb93afb4-8d7f-48ec-9d65-99336c16e610)
+
+## MinGW-w64 Compiler (aka GCC for Windows)
+Note: The TDM build of the MinGW compiler is used because the their build supports building both 32-bit and 64-bit applications using a single toolchain
+
+1. Download the MinGW installer from [here](https://jmeubank.github.io/tdm-gcc/download/) and run the installer.
+
+1. Select `Create`
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/336edadc-d6e2-40be-9dcb-a395b7c38a3a)
+
+1. Select `MinGW-W64/TDM64 (32-bit and 64-bit)`
+   
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/c6e6e194-9b29-4d51-92b0-f005ed523b9e)
+
+1. Set the install directory
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/3b295d6b-c0bb-46d7-8c86-ace0210b9eaf)
+
+1. Select the `TDM-GCC Recommended, C/C++` option and click `Install`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/c27c89a3-12b3-4482-921a-4671a32c4432)
+
+
+
+
 [STM32 Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html) 
 [STM32 Cube MX](https://www.st.com/en/development-tools/stm32cubemx.html) 
 [JLink](https://www.segger.com/downloads/jlink/)
 [Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) 
 [SystemView](https://www.segger.com/downloads/systemview/) 
+[Cadifra UML Editor](https://www.cadifra.com/) 
+[SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) 
