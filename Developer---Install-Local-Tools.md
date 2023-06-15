@@ -46,7 +46,7 @@ SystemView is a real-time recording and visualization tool for embedded systems 
 
 ## Cadifra UML Editor
 The Cadifra tool is used for drawing State Machine diagrams that are then converted to source code using the SinelaboreRT application.  
-* Cadifra is *not* a free tool - a license is required.  The Cadifra tools is **only** required when creating and edit State Machine diagrams that subsequently use the SinelaboreRT application for code generation.
+* Cadifra is *not* a free tool - a license is required.  The Cadifra tool is **only** required when creating and edit State Machine diagrams that subsequently use the SinelaboreRT application for code generation.
 
 1. Download SystemView from [here][(https://www.cadifra.com/) 
 1. Accept the default install options.
@@ -54,7 +54,7 @@ The Cadifra tool is used for drawing State Machine diagrams that are then conver
 
 ## SinelaboreRT UML State Diagrams
 The SinelaboreRT application auto-generates code for State Machines that where drawn using UML notation.  SinelaboreRT supports numerous tools for drawing the diagrams - for our usage we use the Cadifra tool.
-* SinelaboreRT is *not* a free tool - a license is required.  The SinelaboreRT tools is **only** required when auto-generating source code from State Machine diagrams.
+* SinelaboreRT is *not* a free tool - a license is required.  The SinelaboreRT tool is **only** required when auto-generating source code from State Machine diagrams.
 
 1. SinelaboreRT is JAVA application and requires the Java runtime environment version 11 or higher. 
    * If JAVA is not already installed (or an older version is installed) - download and install JAVA from [here](https://jdk.java.net).
