@@ -1,4 +1,4 @@
-Instruction for setting up and configuring the developer environment.  Unless explicitly callout - these instruction apply to setting up the environment for the build server.
+Instruction for setting up and configuring the build server and the developer environment.  
 
 * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools)
   * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
