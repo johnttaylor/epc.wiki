@@ -10,7 +10,8 @@ The following tools are required/used to when developing the software for the GM
 | [Microsoft Help Compiler](https://www.helpandmanual.com/downloads_mscomp.html) | Microsoft | 1.3 | |
 | [Cadifra UML Editor](https://www.cadifra.com/) | [Adrian & Frank Buehlmann](https://www.cadifra.com/contact/) | 1.3.4 | |
 | [SinelaboreRT UML State Diagrams](https://www.sinelabore.de/doku.php/start) | [Peter Mueller](https://www.sinelabore.de/doku.php/wiki/terms_of_use) | 6.0.2 | |
-| [Visual Studio, Community edition](https://visualstudio.microsoft.com/downloads/)| Microsoft| 17.3.6 | |
+| gcc-arm | [GNU](https://www.gnu.org/)| 10.3.0-2 | Contain within the source code repository |
+| [Visual Studio, Community edition](https://visualstudio.microsoft.com/downloads/)| Microsoft| 10.3-2021.10 | |
 | [MinGW-w64](https://jmeubank.github.io/tdm-gcc/download/) | [GNU](https://www.gnu.org/)| 10.3.0-2 | |
 | [STM32 Cube IDE](https://www.st.com/en/development-tools/stm32cubeide.html) |[ST Microelectronics](https://www.st.com/content/st_com/en.html) | 1.12.0 | |
 | [STM32 Cube MX](https://www.st.com/en/development-tools/stm32cubemx.html) | [ST Microelectronics](https://www.st.com/content/st_com/en.html)| 6.8.0| |
