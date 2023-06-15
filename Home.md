@@ -1,9 +1,9 @@
-[Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
     * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
     * [Install Local Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Local-Tools)
+  * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
     * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
@@ -17,4 +17,3 @@
     * [GitHub Integration](https://github.com/johnttaylor/epc/wiki/Jenkins---GitHub-Branch-Integration)
     * [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
     * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
-
