@@ -14,6 +14,16 @@ This GUI application is used for the low-level MCU configuration, i.e. it is nee
 1. Download the installer from [here](https://www.st.com/en/development-tools/stm32cubemx.html) and run the installer
 1. Accept the default install options.
 
+## Outcast
+[Outcast](https://github.com/johnttaylor/Outcast) is used to manage incorporating third-party repositories into a single repository
+1. Pre-requisites:
+   * python 3.8.5 or higher 
+   * git client
+1. Clone the Outcast GitHub repo to the PC.  The clone can be located anywhere on your hard drive
+   * `c:\tools> git clone https://github.com/johnttaylor/Outcast.git`
+1. Add the Outcast bin directory to the command path
+   * `c:\tools> set PATH=%PATH%;\tools\Outcast\bin`
+
 ## Segger J-Link tools
 Segger's tools for programming ARM7 Cortex-M microcontrollers.  **Note:** The on-board ST-LINK chip on the Nucleo-F413ZH can be reprogrammed to be compatible with the Segger tools.
 
