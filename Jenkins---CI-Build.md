@@ -60,11 +60,16 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 ### Code Coverage Report
 1. Click `Add post-build action` and select `Publish Cobertura Coverage Report`.
-2. Enter the following for the `Corbetura xml report pattern` and accept the defaults for the `Advanced` options.
+2. Enter the following for the `Corbetura xml report pattern`, select `Enable New API`, and accept the defaults for the `Advanced` options.
    * `**/tests/**/jenkins-gcovr.xml`
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/71d685bb-22e4-45b8-a19d-d704ea2ce861)
 
+### SLOCCount Report
+1. Click `Add post-build action` and select `Publish SCLOCCount analysis results`.
+2. Enter `cloc.xml` in the `SLOCCount reports` field.
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
 
 ## Set starting Build Number
 1. Set the starting build to `1000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
