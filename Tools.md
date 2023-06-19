@@ -24,3 +24,5 @@ The following tools are required/used to when developing the software for the GM
 | [pexpect](https://pexpect.readthedocs.io/en/stable/install.html) | | 4.8.0 | |
 | [nqbp2](https://github.com/johnttaylor/nqbp2) | [J. Taylor](https://github.com/johnttaylor) | v0.1.5 | No install required, i.e. contain within the source code repository |
 | [ratt](https://github.com/johnttaylor/ratt) | [J. Taylor](https://github.com/johnttaylor) | v2.0.0 | No install required, i.e. contain within the source code repository |
+| [cloc](https://github.com/AlDanial/cloc) | [Al Danial](https://github.com/AlDanial) | v1.96 |  |
+https://github.com/AlDanial/cloc
