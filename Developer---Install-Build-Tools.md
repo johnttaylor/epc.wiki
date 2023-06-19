@@ -5,11 +5,24 @@ The following tools are required for developing software for the GM6000.  All of
 ## Python
 1. Download python from [here](https://www.python.org/downloads/)
 2. Run the Installer
-   1. Custom, Update path
-   2. All users, path -->program files...
-
    * Install version 3.11
    * Note: After you installed python: If when you start python from a terminal window and it launches the browser to Microsoft Store web page see this [link](https://stackoverflow.com/questions/58754860/cmd-opens-windows-store-when-i-type-python) on how to correct the application association.
+
+   1. Select `Customize installation` and select `Add python.exe to PATH`
+
+      ![image](https://github.com/johnttaylor/epc/assets/10332392/0ec36dc2-11b8-4b72-b3e7-3741d8ccdd00)
+
+   1. Select all check boxes
+      
+      ![image](https://github.com/johnttaylor/epc/assets/10332392/2a9f5a0f-6c45-4802-9931-d07ad56a64b5)
+
+   1. Accept the default and select `Install Python 3.11 for all users`
+
+      ![image](https://github.com/johnttaylor/epc/assets/10332392/adcb95a8-9be0-458a-bbf6-9c38b672888c)
+
+
+
+
 
 ## Git
 Click [here](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install) for install instructions
