@@ -1,5 +1,6 @@
 The following plugins were manually installed after running the Jenkins install Wizards
 * [Build TimeoutVersion1.31](https://plugins.jenkins.io/build-timeout) 
+* [Cobertura PluginVersion1.17](https://plugins.jenkins.io/cobertura/)
 * [Email Extension PluginVersion2.97](https://plugins.jenkins.io/email-ext) 
 * [GitHub Integration PluginVersion0.5.0](https://plugins.jenkins.io/github-pullrequest)
 * [GitHub pluginVersion1.37.1](https://plugins.jenkins.io/github) 
@@ -25,6 +26,10 @@ The following plugins are **ALL** of installed on the Jenkins server.  Note: **M
 * [Caffeine API PluginVersion3.1.6-115.vb_8b_b_328e59d8](https://plugins.jenkins.io/caffeine-api) 
 
 * [Checks API pluginVersion2.0.0](https://plugins.jenkins.io/checks-api) 
+
+* [Cobertura PluginVersion1.17](https://plugins.jenkins.io/cobertura/)
+
+* [Code Coverage API PluginVersion4.7.0](https://plugins.jenkins.io/code-coverage-api/)
 
 * [Command Agent Launcher PluginVersion100.v2f6722292ee8](https://plugins.jenkins.io/command-launcher) 
 
