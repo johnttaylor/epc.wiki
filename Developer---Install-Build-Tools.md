@@ -30,6 +30,10 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 2. Run the installer and accept the default options
    * You will see a message that you "already have a newer version of HTML Help". **Ignore this message.** This message refers to the run-time components for displaying HTML Help on Windows, and on current computers the existing runtimes are always newer than those in the HTML Help Workshop package.
 
+## gcovr
+1. Python library.  To install run from the terminal window
+   * `pip install gcovr`
+
 ## MinGW-w64 Compiler (aka GCC for Windows)
 Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions
 
