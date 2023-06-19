@@ -8,10 +8,7 @@ The following plugins were manually installed after running the Jenkins install 
 * [Next Build Number PluginVersion1.8](https://plugins.jenkins.io/next-build-number) 
 * [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
 * [TimestamperVersion1.25](https://plugins.jenkins.io/timestamper) 
-
-
-The following plugins are **ALL** of installed on the Jenkins server.  Note: **Many** of these plugins are not utilized.
-
+* [SLOCCount Plug-inVersion1.27](https://plugins.jenkins.io/sloccount/)
 * [Ant PluginVersion487.vd79d090d4ea_e](https://plugins.jenkins.io/ant)
 * [Apache HttpComponents Client 4.x API PluginVersion4.5.14-150.v7a_b_9d17134a_5](https://plugins.jenkins.io/apache-httpcomponents-client-4-api) 
 
@@ -166,6 +163,8 @@ The following plugins are **ALL** of installed on the Jenkins server.  Note: **M
 * [SCM API PluginVersion672.v64378a_b_20c60](https://plugins.jenkins.io/scm-api) 
 
 * [Script Security PluginVersion1251.vfe552ed55f8d](https://plugins.jenkins.io/script-security) 
+
+* [SLOCCount Plug-inVersion1.27](https://plugins.jenkins.io/sloccount/)
 
 * [SnakeYAML API PluginVersion1.33-95.va_b_a_e3e47b_fa_4](https://plugins.jenkins.io/snakeyaml-api) 
 
