@@ -1,5 +1,6 @@
 # Configure to build the `develop` branch
 Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
+   * Do **NOT** use spaces in the project name.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/657c5eaf-5d03-4876-a73b-a1a79165f2fe)
 
