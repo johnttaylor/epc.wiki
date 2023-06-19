@@ -18,3 +18,4 @@
     * [GitHub Integration](https://github.com/johnttaylor/epc/wiki/Jenkins---GitHub-Branch-Integration)
     * [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
     * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
+    * [Jenkins Running](https://github.com/johnttaylor/epc/wiki/Jenkins---Running)
