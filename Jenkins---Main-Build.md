@@ -1,6 +1,8 @@
 # Configure to build the `main` branch
 Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
 
+   * Do **NOT** use spaces in the project name.
+
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b88c4f9a-f1e5-4f22-a581-5f5a78afe8a6)
 
 
