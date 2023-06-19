@@ -31,10 +31,20 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
-1. Click the `Add build step` button and select `Execute Windows batch command`
-2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project. For more details see [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/2e1e486e-3cb3-4f4a-8964-370e0cd79a74)
+### Build and Unit tests
+1. Click the `Add build step` button and select `Execute Windows batch command`
+2. Enter the following command.  Note: The Jenkins `BUILD_NUMBER` is passed to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project. For more details see [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
+   * `top\build_all_windoze.bat %BUILD_NUMBER%`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/9de91942-32ef-4cde-8387-7d56f3f0fb07)
+
+### Generate Lines-of-Code metrics
+1. Click the `Add build` button and select `Execute Windows batch command`
+2. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
+   * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
+   
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/952fc934-b458-4c88-aa09-f4389d1a545b)
 
 ## Post Build Actions
 ### GitHub PR: set PR status
@@ -47,6 +57,13 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 2. Enter the email address of the technical lead and select `Send e-mail for every unstable build` and `Send separate e-mails to individual who broke the build` options
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
+
+### Code Coverage Report
+1. Click `Add post-build action` and select `Publish Cobertura Coverage Report`.
+2. Enter the following for the `Corbetura xml report pattern` and accept the defaults for the `Advanced` options.
+   * `**/tests/**/jenkins-gcovr.xml`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/71d685bb-22e4-45b8-a19d-d704ea2ce861)
 
 
 ## Set starting Build Number
