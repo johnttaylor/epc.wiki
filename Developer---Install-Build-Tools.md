@@ -47,6 +47,7 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 1. Download the installer from [here](https://www.helpandmanual.com/downloads_mscomp.html) 
 2. Run the installer and accept the default options
    * You will see a message that you "already have a newer version of HTML Help". **Ignore this message.** This message refers to the run-time components for displaying HTML Help on Windows, and on current computers the existing runtimes are always newer than those in the HTML Help Workshop package.
+3. Verify that the help compiler was added to the command path, i.e. the path should contain `C:\Program Files (x86)\HTML Help Workshop`
 
 ## gcovr
 1. Python library for generating code coverage metrics.  To install run from the terminal window
