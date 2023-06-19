@@ -57,6 +57,11 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 1. Python library that is needed by the `ratt` test tool.  To install run from the terminal window
    * `pip install pexpect `
 
+## Cloc
+`Cloc` is used to provide Lines-of-Source-code metrics for the builds.
+1. Download the executable from [here](https://github.com/AlDanial/cloc/releases/tag/v1.96)
+   * The executable can be located anywhere, **however** you need to add the directory to the Windows command path.
+
 ## MinGW-w64 Compiler (aka GCC for Windows)
 Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions
 
