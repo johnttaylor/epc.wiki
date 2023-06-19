@@ -18,3 +18,5 @@
     * [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
     * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
     * [Jenkins Running](https://github.com/johnttaylor/epc/wiki/Jenkins---Running)
+  * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
+    * [GM6000 SWBOM](https://github.com/johnttaylor/epc/wiki/GM6000---Software-Bill-of-Materials-(SWBOM))
