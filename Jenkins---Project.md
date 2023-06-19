@@ -5,8 +5,9 @@ At a minimum 3 Jenkins _projects_ are created.  These projects are:
 
 ## Project Folder
 A Jenkins folder is created to group the above build to together.  To create a folder, click `Dashboard->New item`, enter the folder name and then select `Folder` and click the `OK` button.
+  * Do **NOT** use spaces in the folder name.
 
-![image](https://github.com/johnttaylor/epc/assets/10332392/8db446b0-ba9f-47bc-a7b5-985bd382a251)
+  ![image](https://github.com/johnttaylor/epc/assets/10332392/8db446b0-ba9f-47bc-a7b5-985bd382a251)
 
 
 After the folder has been created, the dashboard view in Jenkins should look like similar to the screenshot below:
@@ -15,6 +16,7 @@ After the folder has been created, the dashboard view in Jenkins should look lik
 
 ## Create a Jenkins Project
 1. Navigate to the Project folder, e.g. `Dashboard->GM6000`
-1. Click `New item` in the left hand menu, enter the project name (e.g. CI Build) and select `Freestyle project` and click the 'OK' button
+1. Click `New item` in the left hand menu, enter the project name (e.g. `CIBuild`) and select `Freestyle project` and click the 'OK' button
+   * Do **NOT** use spaces in the project name.
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/ef89a9dc-bdc1-43fb-b86b-51116d1ee203)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/d228de15-f236-45bc-9e0a-a66805eda663)
