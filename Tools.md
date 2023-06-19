@@ -19,4 +19,5 @@ The following tools are required/used to when developing the software for the GM
 | [Ozone debugger](https://www.segger.com/downloads/jlink/#Ozone) | [Segger](https://www.segger.com/) | v3.20c| |
 | [SystemView](https://www.segger.com/downloads/systemview/) | [Segger](https://www.segger.com/) | v3.50a | |
 | [Outcast](https://github.com/johnttaylor/Outcast) | [J. Taylor](https://github.com/johnttaylor) | v2.1.0 | |
-| [Catch2](https://github.com/catchorg/Catch2/tree/v2.x) | | 2.13.7b | |
+| [Catch2](https://github.com/catchorg/Catch2/tree/v2.x) | | 2.13.7 | |
+| [gcovr](https://gcovr.com/en/stable/installation.html) | | 6.0 | |
