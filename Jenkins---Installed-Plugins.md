@@ -9,6 +9,8 @@ The following plugins were manually installed after running the Jenkins install 
 * [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
 * [TimestamperVersion1.25](https://plugins.jenkins.io/timestamper) 
 * [SLOCCount Plug-inVersion1.27](https://plugins.jenkins.io/sloccount/)
+
+Below is list of all plugins installed.  **Note**: Many of the plugins are not utilized.
 * [Ant PluginVersion487.vd79d090d4ea_e](https://plugins.jenkins.io/ant)
 * [Apache HttpComponents Client 4.x API PluginVersion4.5.14-150.v7a_b_9d17134a_5](https://plugins.jenkins.io/apache-httpcomponents-client-4-api) 
 
@@ -33,8 +35,6 @@ The following plugins were manually installed after running the Jenkins install 
 * [commons-lang3 v3.x Jenkins API PluginVersion3.12.0-36.vd97de6465d5b_](https://plugins.jenkins.io/commons-lang3-api) 
 
 * [commons-text API PluginVersion1.10.0-36.vc008c8fcda_7b_](https://plugins.jenkins.io/commons-text-api) 
-
-* [Config AutoRefresh PluginVersion1.0](https://plugins.jenkins.io/config-autorefresh-plugin) 
 
 * [Credentials Binding PluginVersion604.vb_64480b_c56ca_](https://plugins.jenkins.io/credentials-binding) 
 
