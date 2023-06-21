@@ -18,10 +18,13 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 1. Select `GitHub Pull Requests` with the following options
    * `Hooks plus Cron with Persisted Data`
    * Crontab line set to: `H/2 * * * *`
-   * Trigger Events: `Pull Request Closed`
+   * Trigger Events: 
+     * `Pull Request Closed`
+     * `Description matched to pattern` trigger with a `Skip build phrase` of: `!MAIN` 
+        * This is need so that the develop build is **not** trigger when merging the develop-to-main Pull Request.
    * Accept the default `Experimental` options
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/c404835c-ddeb-4ff8-90c4-49fb92153c6d)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/64487e64-04cd-4b45-b3df-55cc3f95474e)
 
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
