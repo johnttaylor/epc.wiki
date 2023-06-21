@@ -1,1 +1,1 @@
-All things specific to creating, managing, etc. a GitHub project
+GitHub has excellent [instructions](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project) for setting up a GitHub Project.  A summary of the setup instruction is:
