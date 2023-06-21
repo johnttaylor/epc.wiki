@@ -18,9 +18,10 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    * `Hooks plus Cron with Persisted Data`
    * Crontab line set to: `H/2 * * * *`
    * Trigger Events: `Pull Request Opened`, `Commit Changed`
+     * _Optionally_ add the `Description matched to pattern` trigger with a `Skip build phrase` of: `!MAIN` if you want to skip building the PR request used to merged develop to main (since main gets built due to the merge).
    * Accept the default `Experimental` options
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/bcc54b6a-6be0-4ff1-ab66-34f741065a07)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/5f116094-4d7d-40a0-96a2-3b99113ca84d)
 
 ## Build Environment
 1. Select `Add timestamps to the Console Output`
