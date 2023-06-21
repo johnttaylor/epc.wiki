@@ -2,7 +2,7 @@
   * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
     * [GM6000 SWBOM](https://github.com/johnttaylor/epc/wiki/GM6000---Software-Bill-of-Materials-(SWBOM))
   * [GitHub Projects](https://github.com/johnttaylor/epc/wiki/GitHub---Projects)
-    * [GitHub Projects](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
+    * [Setup](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
     * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
