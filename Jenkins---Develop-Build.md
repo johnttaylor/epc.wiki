@@ -15,13 +15,13 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
 
-1. Select `GitHub Branches` with the following options
+1. Select `GitHub Pull Requests` with the following options
    * `Hooks plus Cron with Persisted Data`
    * Crontab line set to: `H/2 * * * *`
-   * Trigger Events: `Hash Changed`
+   * Trigger Events: `Pull Request Closed`
    * Accept the default `Experimental` options
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/d6748339-8607-4871-af10-52a9f7369fb9)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/c404835c-ddeb-4ff8-90c4-49fb92153c6d)
 
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
