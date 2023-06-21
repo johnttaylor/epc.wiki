@@ -21,7 +21,7 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
    * Trigger Events: 
      * `Pull Request Closed`
      * `Description matched to pattern` trigger with a `Skip build phrase` of: `!MAIN` 
-        * This is need so that the develop build is **not** trigger when merging the develop-to-main Pull Request.
+        * This is needed so that the develop build is **not** trigger when merging the develop-to-main Pull Request.
    * Accept the default `Experimental` options
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/64487e64-04cd-4b45-b3df-55cc3f95474e)
