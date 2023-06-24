@@ -25,3 +25,28 @@
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/089fce0a-204f-4021-89fc-c956f29c645d)
 
+# Create Jenkins Credential for the PAT Token
+1. Select `Manage Jenkins`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/134e8b97-9f3f-4c3c-b161-99ae92d753cb" width=75% height=75%>
+
+2. Select `Credentials`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/9c69078e-8fbd-4659-9e8d-42476f0911dd" width=75% height=75%>
+
+3. Click `System` 
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/e53e1db3-f6bc-4a5d-aad0-6ce71052a141" width=75% height=75%>
+
+4. Click `Global credentials (unrestricted)`  
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/78f9a011-7a3b-4b54-9d51-994c3499bb55" width=75% height=75%>
+
+5. Click `Add Credentials`
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/fd533b17-1a36-48ea-ae69-5791a804f72f" width=75% height=75%>
+
+6. Select `Secret Text`, provide a `Description`, enter the PAT Token into the `Secret` field, and then press the `Create` button
+
+   <img src="https://github.com/johnttaylor/epc/assets/10332392/693cd01a-f734-4968-9f1c-5a582f7a0ea5"  width=75% height=50%>
+
