@@ -18,10 +18,10 @@
    * **`admin:repo_hook`** - For managing hooks at GitHub Repositories level including for [Multibranch Pipeline](https://plugins.jenkins.io/workflow-multibranch)
    * `admin:org_hook` - For managing hooks at GitHub Organizations level for [GitHub Organization Folders](https://plugins.jenkins.io/github-organization-folder)
    * **`repo`** - to see private repos. Please note that this is a parent scope, allowing full control of private repositories that includes:
-   * `repo:status` - to manipulate commit statuses
-   * `repo:﻿repo_deployment` - to manipulate deployment statuses
-   * `repo:﻿﻿public_repo` - to access to public repositories
-   * `read:org` and `user:email` - recommended minimum for [GitHub Authentication plugin](https://plugins.jenkins.io/github-oauth/) scopes.The following scope is required for Jenkins:
+     * `repo:status` - to manipulate commit statuses
+     * `repo:﻿repo_deployment` - to manipulate deployment statuses
+     * `repo:﻿﻿public_repo` - to access to public repositories
+     * `read:org` and `user:email` - recommended minimum for [GitHub Authentication plugin](https://plugins.jenkins.io/github-oauth/) scopes. 
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/089fce0a-204f-4021-89fc-c956f29c645d)
 
