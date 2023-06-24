@@ -1,7 +1,7 @@
 # Configure to build Pull Requests
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
-## GitHub Project 
+## Genereal 
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 1. Select `Discard old builds` and enter criteria.  Note: Only minimal history for the Pull Requests builds needs to be kept.
    
