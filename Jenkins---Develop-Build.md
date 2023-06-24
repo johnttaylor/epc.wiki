@@ -10,6 +10,9 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 ## General
 1. Select `Discard old builds` and enter criteria.  Note: This only effects the build logs, etc -->not the build artifacts that captured at the end of successful build.
 
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/3600b239-1b81-4f56-8b8b-cbb9184c0d3c)
+
+
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to **`refs/heads/develop`**
 
@@ -38,7 +41,12 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
    ![image](https://github.com/johnttaylor/epc/assets/10332392/36249079-cac4-40f6-b303-586b5b955ffd)
 
 ## Post Build Actions
-### TBD...
+### Archive the artifacts
+1. Click `Add post-build action` and select `Archive the artifacts`.  
+1. Set the `Files to archive` field to: `_artifacts/*`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8e4bb6e6-689d-4e1a-b8c9-948145635499)
+
 
 ## Set starting Build Number
 1. Set the starting build to `2000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
