@@ -32,7 +32,13 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
    ![image](https://github.com/johnttaylor/epc/assets/10332392/c94b0e41-81b1-4fc0-b21e-89deaa676611)
 
 ## Post Build Actions
-### TBD...
+### Archive the artifacts
+1. Click `Add post-build action` and select `Archive the artifacts`.  
+1. Set the `Files to archive` field to: `_artifacts/*`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8e4bb6e6-689d-4e1a-b8c9-948145635499)
+
+
 
 ## Set starting Build Number
 1. Set the starting build to `3000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
