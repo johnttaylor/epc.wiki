@@ -41,7 +41,7 @@
 
    <img src="https://github.com/johnttaylor/epc/assets/10332392/134e8b97-9f3f-4c3c-b161-99ae92d753cb" width=75% height=75%>
 
-2. Select `System Configuration->Credentials`
+2. Select `Security/Credentials`
 
    <img src="https://github.com/johnttaylor/epc/assets/10332392/9c69078e-8fbd-4659-9e8d-42476f0911dd" width=75% height=75%>
 
