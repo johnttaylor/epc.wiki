@@ -7,8 +7,12 @@ Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins-
 
 _Note:_ Only the configuration that is **different** from the CI build is shown.
 
+## General
+1. Select `Discard old builds` and enter criteria.  Note: This only effects the build logs, etc -->not the build artifacts that captured at the end of successful build.
+
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to **`refs/heads/develop`**
+
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/720721e1-7806-486c-bff9-89d688ceae43)
 
