@@ -3,8 +3,9 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 ## GitHub Project 
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
+1. Select `Discard old builds` and enter criteria.  Note: Only minimal history for the Pull Requests builds needs to be kept.
    
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/93231c3e-2c68-40d9-b176-4bab20341d6d)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/6196dd03-7a20-4d5b-87be-3aa4118b8330)
 
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to `**`
