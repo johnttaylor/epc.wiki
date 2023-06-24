@@ -26,3 +26,4 @@ The following tools are required/used to when developing the software for the GM
 | [ratt](https://github.com/johnttaylor/ratt) | [J. Taylor](https://github.com/johnttaylor) | v2.0.0 | No install required, i.e. contain within the source code repository |
 | [cloc](https://github.com/AlDanial/cloc) | [Al Danial](https://github.com/AlDanial) | v1.96 |  |
 https://github.com/AlDanial/cloc
+| [7-Zip](https://www.7-zip.org/download.html) for Windows | [7-Zip.org](https://www.7-zip.org/) | v23.01 | |
