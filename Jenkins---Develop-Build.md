@@ -8,7 +8,7 @@ Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins-
 _Note:_ Only the configuration that is **different** from the CI build is shown.
 
 ## General
-1. Select `Discard old builds` and enter criteria.  Note: This only effects the build logs, etc -->not the build artifacts that captured at the end of successful build.
+1. Select `Discard old builds` and enter criteria.  Note: The build artifacts will be deleted when old builds are discarded.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/3600b239-1b81-4f56-8b8b-cbb9184c0d3c)
 
