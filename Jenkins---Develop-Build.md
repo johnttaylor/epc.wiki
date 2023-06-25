@@ -14,10 +14,12 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 
 
 ## Source Code Management
-1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to **`refs/heads/develop`**
+1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential).
+1. Click `Advance` and name the repository
+1. St the `Branches to build` to **`refs/heads/develop`**
 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/720721e1-7806-486c-bff9-89d688ceae43)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/e989114a-2ed6-4cb9-835b-97e9c9e35e3b)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
