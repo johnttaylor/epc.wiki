@@ -16,8 +16,9 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential).
 1. Click `Advance` and name the repository
-1. St the `Branches to build` to **`refs/heads/develop`**
-
+1. Set the `Branches to build` to **`refs/heads/develop`**
+1. Click the `Add` button to the `Custom user name/e-mail address`
+   1. Enter a GitHub user and email address.  This user/email address will be used Jenkins push changes to GitHub 
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/e989114a-2ed6-4cb9-835b-97e9c9e35e3b)
 
