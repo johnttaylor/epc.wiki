@@ -13,7 +13,7 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 1. Click `Advance` and name the repository
 1. St the `Branches to build` to **`refs/heads/main`**
 1. Click the `Add` button to the `Custom user name/e-mail address`
-   1. Enter a GitHub user and email address.  This user/email address will be used Jenkins push changes to GitHub 
+   1. Enter a GitHub user and email address.  This user/email address will be used by Jenkins when/if it pushes changes to GitHub 
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/88aeec92-a0f1-410f-8c6a-4dc49becb13c)
 
