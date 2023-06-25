@@ -50,7 +50,7 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
    1. Select `Create new tag`
    1. Set the `Target remote name` to the same name used when setting up the repository
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/29ca0d6f-b7e1-4404-8ff7-0a1db19789ac)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/385387e7-c468-43a0-bc4f-d509746fbe22)
 
 
 ## Set starting Build Number
