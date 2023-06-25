@@ -42,6 +42,15 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/8e4bb6e6-689d-4e1a-b8c9-948145635499)
 
+### Git Publisher
+1. Click `Add post-build action` and select `Git Publisher`.  
+1. Select `Push Only if Build Succeeds`
+1. Click `Add Tag`
+   1. Enter `MAIN-${BUILD_NUMBER}` for the `Tag to push` field
+   1. Select `Create new tag`
+   1. Set the `Target remote name` to the same name used when setting up the repository
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/29ca0d6f-b7e1-4404-8ff7-0a1db19789ac)
 
 
 ## Set starting Build Number
