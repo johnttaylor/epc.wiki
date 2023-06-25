@@ -6,5 +6,6 @@ Due to how the GitHub Pull Request integration/plugin works, the pull requests d
 * PR to `main`: The description **must** contain the keyword phrase: **`!MAIN`**
 
 ## CI Builds
-1. CI Builds need to be triggered from GitHub, i.e. do **not** use the `Build Now` button/menu selection.
+1. You can not 'rebuild' a PR build once Jenkins has attempted to build it, i.e. do **not** use the `Build Now` button/menu selection to re-run a build that failed because something was _wrong_ with Jenkins.
    * When the CI Build is launched using `Build Now` - the `GitHub PR: Set PR Status` post build step fails with an [exception](https://github.com/KostyaSha/github-integration-plugin/issues/268).  
+1. **HOWEVER** If you are waiting to Jenkins to detected a new PR/commit - you can use the `Build Now` button
