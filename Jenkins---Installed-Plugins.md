@@ -9,6 +9,7 @@ The following plugins were manually installed after running the Jenkins install 
 * [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
 * [TimestamperVersion1.25](https://plugins.jenkins.io/timestamper) 
 * [SLOCCount Plug-inVersion1.27](https://plugins.jenkins.io/sloccount/)
+* [Git Tag Message Plugin Version1.7.1](https://plugins.jenkins.io/git-tag-message/)
 
 Below is list of all plugins installed.  **Note**: Many of the plugins are not utilized.
 * [Ant PluginVersion487.vd79d090d4ea_e](https://plugins.jenkins.io/ant)
@@ -61,6 +62,8 @@ Below is list of all plugins installed.  **Note**: Many of the plugins are not u
 
 * [GitHub Integration PluginVersion0.5.0](https://plugins.jenkins.io/github-pullrequest)
 * [GitHub pluginVersion1.37.1](https://plugins.jenkins.io/github) 
+* [Git Tag Message Plugin Version1.7.1](https://plugins.jenkins.io/git-tag-message/)
+
 * [GradleVersion2.7](https://plugins.jenkins.io/gradle) 
 
 * [Instance IdentityVersion142.v04572ca_5b_265](https://plugins.jenkins.io/instance-identity) 
