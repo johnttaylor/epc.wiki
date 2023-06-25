@@ -20,7 +20,7 @@ _Note:_ Only the configuration that is **different** from the CI build is shown.
 1. Click the `Add` button to the `Custom user name/e-mail address`
    1. Enter a GitHub user and email address.  This user/email address will be used Jenkins push changes to GitHub 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/e989114a-2ed6-4cb9-835b-97e9c9e35e3b)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/eada3f6b-6f4d-4edb-a21f-96db459bc877)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
