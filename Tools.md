@@ -27,3 +27,4 @@ The following tools are required/used to when developing the software for the GM
 | [cloc](https://github.com/AlDanial/cloc) | [Al Danial](https://github.com/AlDanial) | v1.96 |  |
 https://github.com/AlDanial/cloc
 | [7-Zip](https://www.7-zip.org/download.html) for Windows | [7-Zip.org](https://www.7-zip.org/) | v23.01 | |
+| [wsl](https://learn.microsoft.com/en-us/windows/wsl/install) | Microsoft | wsl2 or wsl1 | If the build machine is a VM and the VM platform does not supported nested virtualization you will need to install wsl1 |
