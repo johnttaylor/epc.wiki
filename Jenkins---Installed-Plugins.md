@@ -9,6 +9,8 @@ The following plugins were manually installed after running the Jenkins install 
 * [Safe Restart PluginVersion0.7](https://plugins.jenkins.io/saferestart) 
 * [TimestamperVersion1.25](https://plugins.jenkins.io/timestamper) 
 * [SLOCCount Plug-inVersion1.27](https://plugins.jenkins.io/sloccount/)
+* [Parameterized Trigger pluginVersion2.46](https://plugins.jenkins.io/parameterized-trigger/)
+
 
 
 Below is list of all plugins installed.  **Note**: Many of the plugins are not utilized.
@@ -110,6 +112,7 @@ Below is list of all plugins installed.  **Note**: Many of the plugins are not u
 
 * [PAM Authentication pluginVersion1.10](https://plugins.jenkins.io/pam-auth) 
 
+* [Parameterized Trigger pluginVersion2.46](https://plugins.jenkins.io/parameterized-trigger/)
 * [PipelineVersion596.v8c21c963d92d](https://plugins.jenkins.io/workflow-aggregator) 
 
 * [Pipeline Graph Analysis PluginVersion202.va_d268e64deb_3](https://plugins.jenkins.io/pipeline-graph-analysis) 
