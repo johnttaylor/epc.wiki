@@ -1,6 +1,7 @@
 Install, configuration, job construction, etc for the Jenkins CI build server
 
 * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
+* [Jenkins Linux Agent Setup](https://github.com/johnttaylor/epc/wiki/Jenkins---Linux-Agent-Setup)
 * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
   * [SSH Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---SSH-Credentials)    
   * [PAT Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---PAT-Credentials)    
@@ -9,5 +10,7 @@ Install, configuration, job construction, etc for the Jenkins CI build server
   * [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) 
   * [Develop Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) 
   * [Main Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build) 
+* [GitHub Integration](https://github.com/johnttaylor/epc/wiki/Jenkins---GitHub-Branch-Integration)
 * [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
 * [Jenkins Plugins](https://github.com/johnttaylor/epc/wiki/Jenkins---Installed-Plugins)
+ [Jenkins Running](https://github.com/johnttaylor/epc/wiki/Jenkins---Running)
