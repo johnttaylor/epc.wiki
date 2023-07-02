@@ -23,7 +23,9 @@
    ![image](https://github.com/johnttaylor/epc/assets/10332392/8d963331-42b9-4a39-b543-f8f955ba4ced)
 
 # Tool Configuration
-Select `Dashboard->Manage Jenkins->Tools`
+1. Select `Dashboard->Manage Jenkins->Tools`
+   
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/62e2c032-8967-473a-9f4f-d9a70143ed68)
 
 ## Git Installation
 1. Builds are done on both Windows and Linux host machine.  The `git` command/path needs to define such that it will work on both hosts, i.e. **no** `.exe` file extension
