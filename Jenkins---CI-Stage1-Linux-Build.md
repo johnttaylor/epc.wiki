@@ -2,15 +2,21 @@
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
-1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 1. Select `Discard old builds` and enter criteria.  Note: Only minimal history for the Pull Requests builds needs to be kept.
-   
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/6196dd03-7a20-4d5b-87be-3aa4118b8330)
+1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
+1. Select `Restrict where this project can bed run` and enter the Linux Agent's name
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/361ebd30-6d9f-40bb-be62-1156a9d5eeb1)
 
 ## Source Code Management
-1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential), and finally set the `Branches to build` to `**`
+1. Select `Git`, enter the **SSH** clone URL for the repository, 
+1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
+1. Click the `Advance` button and enter the following for the _Refspec_ field:
+   * `+refs/pull/${GITHUB_PR_NUMBER}/merge:refs/remotes/origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
+1. Enter the following for the _Branch Specificier_ field:
+   * `origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/4ebcf0d9-a706-49a2-b814-68732ead8b02)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/7254aa5a-4c4a-4e14-bc0a-18ff437246aa)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
