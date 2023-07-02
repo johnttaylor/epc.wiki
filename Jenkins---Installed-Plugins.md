@@ -2,6 +2,7 @@ The following plugins were manually installed after running the Jenkins install 
 * [Build TimeoutVersion1.31](https://plugins.jenkins.io/build-timeout) 
 * [Cobertura PluginVersion1.17](https://plugins.jenkins.io/cobertura/)
 * [Email Extension PluginVersion2.97](https://plugins.jenkins.io/email-ext) 
+* [GitHub API PluginVersion1.314-431.v78d72a_3fe4c3](https://plugins.jenkins.io/github-api) 
 * [GitHub Integration PluginVersion0.5.0](https://plugins.jenkins.io/github-pullrequest)
 * [GitHub pluginVersion1.37.1](https://plugins.jenkins.io/github) 
 * [Mailer PluginVersion457.v3f72cb_e015e5](https://plugins.jenkins.io/mailer) 
