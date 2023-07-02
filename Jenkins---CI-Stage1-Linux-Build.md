@@ -48,37 +48,24 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/8d6bd528-5f6b-4385-93be-8bae0952839b)
 
-### Generate Lines-of-Code metrics
-1. Click the `Add build` button and select `Execute Windows batch command`
-2. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
-   * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
-   
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/952fc934-b458-4c88-aa09-f4389d1a545b)
-
 ## Post Build Actions
-### GitHub PR: set PR status
-1. Click `Add post-build action` and select `GitHub PR: set PR status`.  Accept all of the default options.
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/a9961835-cba0-493d-9e13-9304eef5a845)
-
 ### E-mail Notification
 1. Click `Add post-build action` and select `E-mail Notification`.  
 2. Enter the email address of the technical lead and select `Send e-mail for every unstable build` and `Send separate e-mails to individual who broke the build` options
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
 
-### Code Coverage Report
-1. Click `Add post-build action` and select `Publish Cobertura Coverage Report`.
-2. Enter the following for the `Corbetura xml report pattern`, select `Enable New API`, and accept the defaults for the `Advanced` options.
-   * `**/tests/**/jenkins-gcovr.xml`
+### Trigger parameterized build on other projects
+1. Click `Add post-build action` and select `Trigger parameterized build on other projects`.  
+1. Enter the down stream project to build: `CI-Stage2-windows`
+1. Add the following _Trigger Parameters`
+   * `Pass through Git Commit that was built`
+   * `Predefined parameters` and then enter the following lines:
+      ```
+      MY_BUILD_NUMBER=0
+      GITHUB_PR_NUMBER=${GITHUB_PR_NUMBER}
+      ```
+     
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/71d685bb-22e4-45b8-a19d-d704ea2ce861)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/98b5a929-72c2-4b3d-8953-c89cf24553af)
 
-### SLOCCount Report
-1. Click `Add post-build action` and select `Publish SCLOCCount analysis results`.
-2. Enter `cloc.xml` in the `SLOCCount reports` field.
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
-
-## Set starting Build Number
-1. Set the starting build to `1000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
