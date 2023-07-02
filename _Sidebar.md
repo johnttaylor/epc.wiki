@@ -11,6 +11,7 @@
   * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Things-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
+    * [Jenkins Linux Agent Setup](https://github.com/johnttaylor/epc/wiki/Jenkins---Linux-Agent-Setup)
     * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
       * [SSH Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---SSH-Credentials)    
       * [PAT Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---PAT-Credentials)    
