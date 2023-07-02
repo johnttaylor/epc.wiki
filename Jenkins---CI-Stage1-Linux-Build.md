@@ -16,36 +16,37 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Enter the following for the _Branch Specificier_ field:
    * `origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/7254aa5a-4c4a-4e14-bc0a-18ff437246aa)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/d3f574cc-2d0f-465a-b169-0224290ba7c4)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
 
-1. Select `GitHub Pull Request` with the following options
-   * `Hooks plus Cron with Persisted Data`
-   * Crontab line set to: `H/2 * * * *`
-   * Trigger Events: `Pull Request Opened`, `Commit Changed`
-     * _Optionally_ add the `Description matched to pattern` trigger with a `Skip build phrase` of: `!MAIN` if you want to skip building the PR request used to merged develop to main (since main gets built due to the merge).
-   * Accept the default `Experimental` options
+1. Select `GitHub Pull Request` 
+1. Select `Hooks plus Cron with Persisted Data`
+1. Set the _Crontab line_ to desired polled rate, e.g. once a minute: `* * * * *`
+1. Add the following _Trigger Events`
+   * `Pull Request Opened`
+   * `Commit Changed`
+   * `Not mergeable' and select `Skip building unmergeable pull requests`
+1. Accept the default `Experimental` options
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/5f116094-4d7d-40a0-96a2-3b99113ca84d)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8d19cdd9-5ada-4bfd-9683-d1c77b54469a)
 
 ## Build Environment
 1. Select `Add timestamps to the Console Output`
-1. Select `Terminate a build if it's stuck` and set the timeout to `60` minutes
+1. Select `Terminate a build if it's stuck` and set the timeout to `20` minutes
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/97374287-9302-4997-a6a7-1bd99253aa48)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/88864979-7ec6-4351-a22e-44c344b84050)
 
 
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
 
-### Build and Unit tests
-1. Click the `Add build step` button and select `Execute Windows batch command`
+1. Click the `Add build step` button and select `Execute shell`
 2. Enter the following command.  Note: The Jenkins `BUILD_NUMBER` is passed to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project. For more details see [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
-   * `top\build_all_windoze.bat %BUILD_NUMBER%`
+   * `top/build_linux.sh $BUILD_NUMBER`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/9de91942-32ef-4cde-8387-7d56f3f0fb07)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8d6bd528-5f6b-4385-93be-8bae0952839b)
 
 ### Generate Lines-of-Code metrics
 1. Click the `Add build` button and select `Execute Windows batch command`
