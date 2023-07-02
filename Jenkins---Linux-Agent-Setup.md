@@ -21,4 +21,5 @@ One option for a Linux based slave build agent - is to have Jenkins simply SSH i
         chmod 600 .ssh/authorized_keys
         chmod 700 .ssh
         ```
+1. Add the private key (i.e. `is_ras` file contents) to Jenkins.  Follow the steps [here](https://github.com/johnttaylor/epc/wiki/Jenkins---SSH-Credentials#update-jenkins-with-the-private-key) to create a new SSH Credential for Jenkins.  Name the credentials (e.g. `SSH-Key-for-Linux-Agent`) so you find when configuring the Linux agent.
 
