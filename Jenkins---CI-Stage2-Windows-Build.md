@@ -28,22 +28,13 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    ![image](https://github.com/johnttaylor/epc/assets/10332392/d3f574cc-2d0f-465a-b169-0224290ba7c4)
 
 ## Build Triggers
-**Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
+**Uncheck** all build triggers
 
-1. Select `GitHub Pull Request` 
-1. Select `Hooks plus Cron with Persisted Data`
-1. Set the _Crontab line_ to desired polled rate, e.g. once a minute: `* * * * *`
-1. Add the following _Trigger Events`
-   * `Pull Request Opened`
-   * `Commit Changed`
-   * `Not mergeable' and select `Skip building unmergeable pull requests`
-1. Accept the default `Experimental` options
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8d19cdd9-5ada-4bfd-9683-d1c77b54469a)
+![image](https://github.com/johnttaylor/epc/assets/10332392/06724321-4a6d-4722-bf73-7db241443101)
 
 ## Build Environment
 1. Select `Add timestamps to the Console Output`
-1. Select `Terminate a build if it's stuck` and set the timeout to `20` minutes
+1. Select `Terminate a build if it's stuck` and set the timeout to `60` minutes
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/88864979-7ec6-4351-a22e-44c344b84050)
 
@@ -51,24 +42,22 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
 
-1. Click the `Add build step` button and select `Execute shell`
-2. Enter the following command.  Note: The Jenkins `BUILD_NUMBER` is passed to the script.  The `BUILD_NUMBER` is the canonical build number for all software images in the project. For more details see [Jenkins Build Number](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number)
-   * `top/build_linux.sh $BUILD_NUMBER`
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8d6bd528-5f6b-4385-93be-8bae0952839b)
-
-### Generate Lines-of-Code metrics
+1. Click the `Add build step` button and select `Execute Windows batch command`
+1. Enter the following command.  Note: Pass the _build number_ from the project's parameter list.
+   * `top\build_all_windoze.bat %MY_BUILD_NUMBER%`
 1. Click the `Add build` button and select `Execute Windows batch command`
-2. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
+1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
-   
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/952fc934-b458-4c88-aa09-f4389d1a545b)
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/0f30850d-6d83-4396-ae2b-05dc283144c3)
 
 ## Post Build Actions
-### GitHub PR: set PR status
-1. Click `Add post-build action` and select `GitHub PR: set PR status`.  Accept all of the default options.
+### Archive Artifacts
+1. Click `Add post-build action` and select Archive the artifacts`.  
+2. Enter the following for the _Files to archive' field:
+   * `_artifacts/*`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/a9961835-cba0-493d-9e13-9304eef5a845)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/e114f0d4-fbe5-4682-ae43-841d6ea1da26)
 
 ### E-mail Notification
 1. Click `Add post-build action` and select `E-mail Notification`.  
@@ -88,6 +77,3 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 2. Enter `cloc.xml` in the `SLOCCount reports` field.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
-
-## Set starting Build Number
-1. Set the starting build to `1000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
