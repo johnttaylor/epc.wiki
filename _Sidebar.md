@@ -18,6 +18,7 @@
     * [System and Plugin](https://github.com/johnttaylor/epc/wiki/Jenkins---System-and-Plugin-Configuration)
     * [Projects](https://github.com/johnttaylor/epc/wiki/Jenkins---Project)
       * [CI Stage1 Linux build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage1-Linux-Build) 
+      * [CI Stage2 Windows build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage1-Windows-Build)
       * [Develop Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) 
       * [Main Build](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build) 
     * [GitHub Integration](https://github.com/johnttaylor/epc/wiki/Jenkins---GitHub-Branch-Integration)
