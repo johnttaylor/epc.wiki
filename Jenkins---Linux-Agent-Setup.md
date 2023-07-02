@@ -9,7 +9,7 @@ One option for a Linux based slave build agent - is to have Jenkins simply SSH i
 1. The GCC compiler toolchain installed on the Linux box
 1. Python 3.x installed on the box **and** an alias setup for `python` so that it calls the `python3` executable
 1. SSH Daemon running on the Linux box.
-1. Create a _jenkins_ user account
+1. Create a _jenkins_ user account (can be any name - just needs to be dedicate user account for Jenkins)
 1. Create a set of SSH keys for Jenkins to use when SSH'ing into the Linux box.
    1. On the Linux box, login as the _jenkins_ user
    1. In the _jenkins_ home directory, create a set of SSH keys by typing `ssh-keygen`
