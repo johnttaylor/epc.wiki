@@ -1,4 +1,4 @@
-# Configure to build Pull Requests for on a Linux host
+# Configure to build Pull Requests for on a Windows host
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
