@@ -4,9 +4,18 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 ## General 
 1. Select `Discard old builds` and enter criteria.  Note: Only minimal history for the Pull Requests builds needs to be kept.
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
-1. Select `Restrict where this project can bed run` and enter the Linux Agent's name
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/361ebd30-6d9f-40bb-be62-1156a9d5eeb1)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/d6699145-e42a-49d1-a565-625e6c4a79f9)
+
+1. Select `This project is parameterized
+   1. Add the following `String Parameter`
+      * `MY_BUILD_NUMBER`
+   1. Add the following `String Parameter`
+      * `GITHUB_PR_NUMBER`
+1. Select `Restrict where this project can be run`
+   * Set the _Label Expression_ to `built-in`
+   
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/0bfac44f-d0d8-4c95-9c62-77e0256583da)
 
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, 
