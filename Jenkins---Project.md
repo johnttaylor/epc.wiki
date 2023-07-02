@@ -1,7 +1,13 @@
-At a minimum 3 Jenkins _projects_ are created.  These projects are:
-* [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) project that builds Pull Requests.  The CI build is triggered when a PR is submitted and when a PR has new commit.
-* [Develop branch](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to develop.
-* [Main branch](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build)  project. The develop project is triggered when there is new code committed to the branch, i.e. when a PR is merged to main.
+There are a minimum of 3 Jenkins _projects_ per build Host/platform that need to be created.  The project requires a Windows and Linux Host build machines, so there are 6 projects that get created.  The Jenkins projects are:
+
+
+* [CI-Stage1-linux](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) project that builds Pull Requests for a Linux platform.  The CI build is triggered when a PR is submitted and when a PR has new commit.
+* [CI-Stage2-windows](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build) project that builds Pull Requests for Windows and target platforms.  The build is triggered when the _CI-Stage1-Linux_ build successfully completes.
+* [Develop-Stage1-linux](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) project that builds the `develop` branch for a Linux platform. The develop project is triggered when there is new code committed to the `develop` branch, i.e. when a PR is merged to `develop`.
+* [Develop-Stage2-windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) project that builds the `develop` branch for Windows and target platforms.. The build is triggered when the _Develop-Stage1-linux_ build successfully completes.
+
+* [Main-Stage1-linux](https://github.com/johnttaylor/epc/wiki/Jenkins---Main-Build) project that builds the `master` branch for a Linux platform. The develop project is triggered when there is new code committed to the `main` branch, i.e. when `develop` is merged to `main`.
+* [Main-Stage2-windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Build) project that builds the `main` branch for Windows and target platforms.. The build is triggered when the _Main-Stage1-linux_ build successfully completes.
 
 ## Project Folder
 A Jenkins folder is created to group the above build to together.  To create a folder, click `Dashboard->New item`, enter the folder name and then select `Folder` and click the `OK` button.
