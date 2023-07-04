@@ -10,7 +10,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b1aaaef0-5a04-43b1-a7e8-617797df03c0)
 
-1. Select `This project is parameterized
+1. Select `This project is parameterized`
    1. Add the following `String Parameter`
       * `MY_BUILD_NUMBER`
    1. Add the following `String Parameter`
