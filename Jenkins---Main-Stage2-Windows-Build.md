@@ -1,4 +1,4 @@
-# Configure to build the `main` branch
+# Configure to build the `main` branch for a Window host
 Start by copying the [Develop-Stage2-windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Develop-Stage2-windows).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `Develop-Stage2-windows` in the `Copy from` option, then click the `OK` button.
    * Do **NOT** use spaces in the project name.
 
@@ -8,7 +8,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 ## General
 1. Do **NOT** select `Discard old builds` 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/3600b239-1b81-4f56-8b8b-cbb9184c0d3c)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/b1aaaef0-5a04-43b1-a7e8-617797df03c0)
 
 
 ## Source Code Management
