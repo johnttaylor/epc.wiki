@@ -2,7 +2,7 @@
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
-1. Select `Discard old builds` and enter criteria.  
+1. Select `Discard old builds` and enter criteria.  Note: The build artifacts will be deleted when old builds are discarded.
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/39b5f902-9d91-4adc-a75f-8b476ce5b069)
@@ -11,21 +11,21 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    1. Add the following `String Parameter`
       * `MY_BUILD_NUMBER`
    1. Add the following `String Parameter`
-      * `GITHUB_PR_NUMBER`
+      * `sha1`
 1. Select `Restrict where this project can be run`
    * Set the _Label Expression_ to `built-in`
    
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/0bfac44f-d0d8-4c95-9c62-77e0256583da)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/7eadcec2-61ec-437f-aa99-8e78aa256f35)
 
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, 
 1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
 1. Click the `Advance` button and enter the following for the _Refspec_ field:
-   * `+refs/pull/${GITHUB_PR_NUMBER}/merge:refs/remotes/origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
+   * `refs/heads/develop:refs/remotes/origin/develop`
 1. Enter the following for the _Branch Specificier_ field:
-   * `origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
+   * `sha1`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/d3f574cc-2d0f-465a-b169-0224290ba7c4)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/7bdd68b8-35dd-4801-b075-f019f095eaf9)
 
 ## Build Triggers
 **Uncheck** all build triggers
@@ -44,12 +44,12 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 1. Click the `Add build step` button and select `Execute Windows batch command`
 1. Enter the following command.  Note: Pass the _build number_ from the project's parameter list.
-   * `top\build_all_windoze.bat %MY_BUILD_NUMBER%`
+   * `top\build_all_windoze.bat %MY_BUILD_NUMBER% DEVELOP`
 1. Click the `Add build` button and select `Execute Windows batch command`
 1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/0f30850d-6d83-4396-ae2b-05dc283144c3)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/78be6d60-89bf-4c51-9b9c-f10bc5d58560)
 
 ## Post Build Actions
 ### Archive Artifacts
