@@ -3,7 +3,7 @@ Start by copying the [CI-Stage2-windows](https://github.com/johnttaylor/epc/wiki
    * Do **NOT** use spaces in the project name.
 
    
-_Note:_ Only the configuration that is **different** from the CI build is shown.
+_Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General
 1. Select `Discard old builds` and enter criteria.  Note: The build artifacts will be deleted when old builds are discarded.
