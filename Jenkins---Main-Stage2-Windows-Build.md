@@ -27,7 +27,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Click the `Advance` button.
    * Enter `epc` in the `Name` field
    * Enter the following for the _Refspec_ field:
-     * `refs/heads/develop:refs/remotes/origin/develop`
+     * `refs/heads/main:refs/remotes/origin/main`
 1. Enter the following for the _Branch Specifier_ field:
    * `sha1`
 1. Click the `Add` button for _Additional Behaviors_ and select `Custom user name/e-mail address`
@@ -57,7 +57,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/78be6d60-89bf-4c51-9b9c-f10bc5d58560)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/3ddb569b-72a7-4856-98c1-82c51f499223)
 
 ## Post Build Actions
 ### Archive Artifacts
@@ -90,8 +90,8 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Click `Add post-build action` and select `Git Publisher`.
 1. Select `Push Only If Build Succeeds
 1. Click `Add Tag`
-   * Enter `DEVELOP-${MY_BUILD_NUMBER} in the _Tag to push` field
+   * Enter `MAIN-${MY_BUILD_NUMBER} in the _Tag to push` field
    * Select `Create New Tag`
    * Enter `epc` in the `Target remote name`.  Note: This is the _Name_ of the repository configured in the _Source Code Management_ step
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/fe67512a-e171-454d-bf8a-28c5db12bb4f)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/7a338f05-edab-425c-aceb-38ada8ff1b0c)
