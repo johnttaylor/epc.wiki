@@ -1,5 +1,5 @@
 # Configure to build the `develop` branch for on a Linux host
-Start by copying the [CI-Stage1-Linux](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage1-Linux-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
+Start by copying the [CI-Stage1-linux](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage1-Linux-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI-Stage1-linux` in the `Copy from` option, then click the `OK` button.
    * Do **NOT** use spaces in the project name.
 
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
@@ -21,7 +21,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Click the `Add` button to the `Custom user name/e-mail address`
    1. Enter a GitHub user and email address.  This user/email address will be used by Jenkins when/if it pushes changes to GitHub 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/2f37ce14-6342-46e5-8fa6-39db82ca6f40)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/3a3763ef-7f94-4a7e-b3b6-5970ba230039)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
