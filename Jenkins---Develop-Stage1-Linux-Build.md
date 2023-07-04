@@ -5,7 +5,7 @@ Start by copying the [CI-Stage1-linux](https://github.com/johnttaylor/epc/wiki/J
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
-1. Select `Discard old builds` and enter criteria.  Note: Recommend that development builds are only kept for a few months at the most.
+1. Select `Discard old builds` and enter criteria.  Note: The build artifacts will be deleted when old builds are discarded.
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 1. Select `Restrict where this project can bed run` and enter the Linux Agent's name
 
