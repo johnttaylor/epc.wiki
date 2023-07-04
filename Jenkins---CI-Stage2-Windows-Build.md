@@ -2,10 +2,10 @@
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
-1. Select `Discard old builds` and enter criteria.  Note: Only minimal history for the Pull Requests builds needs to be kept.
+1. Select `Discard old builds` and enter criteria.  
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/d6699145-e42a-49d1-a565-625e6c4a79f9)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/39b5f902-9d91-4adc-a75f-8b476ce5b069)
 
 1. Select `This project is parameterized
    1. Add the following `String Parameter`
