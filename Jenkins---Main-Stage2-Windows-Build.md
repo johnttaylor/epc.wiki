@@ -7,7 +7,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 ## General
 1. Do **NOT** select `Discard old builds` 
-
+1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b1aaaef0-5a04-43b1-a7e8-617797df03c0)
 
 
