@@ -25,7 +25,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    * Enter `epc` in the `Name` field
    * Enter the following for the _Refspec_ field:
      * `refs/heads/develop:refs/remotes/origin/develop`
-1. Enter the following for the _Branch Specificier_ field:
+1. Enter the following for the _Branch Specifier_ field:
    * `sha1`
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/8ba5653f-47dd-4a64-9ba1-60cff4d7824b)
