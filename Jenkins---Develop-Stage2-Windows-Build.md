@@ -1,4 +1,4 @@
-# Configure to build the `develop` branch
+# Configure to build the `develop` branch for a Windows host
 Start by copying the [CI-Stage2-windows](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage2-windows).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI-Stage2-windows` in the `Copy from` option, then click the `OK` button.
    * Do **NOT** use spaces in the project name.
 
