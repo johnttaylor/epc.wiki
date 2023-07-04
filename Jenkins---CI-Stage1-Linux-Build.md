@@ -13,7 +13,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
 1. Click the `Advance` button and enter the following for the _Refspec_ field:
    * `+refs/pull/${GITHUB_PR_NUMBER}/merge:refs/remotes/origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
-1. Enter the following for the _Branch Specificier_ field:
+1. Enter the following for the _Branch Specificizer_ field:
    * `origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/d3f574cc-2d0f-465a-b169-0224290ba7c4)
