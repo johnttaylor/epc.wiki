@@ -1,6 +1,8 @@
 # Configure to build the `develop` branch for on a Linux host
 Start by copying the [CI-Stage1-Linux](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Stage1-Linux-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
-   * Do **NOT** use spaces in the project name._Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
+   * Do **NOT** use spaces in the project name.
+
+_Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
 1. Select `Discard old builds` and enter criteria.  Note: Recommend that development builds are only kept for a few months at the most.
@@ -16,22 +18,25 @@ Start by copying the [CI-Stage1-Linux](https://github.com/johnttaylor/epc/wiki/J
    * `refs/heads/develop:refs/remotes/origin/develop`
 1. Enter the following for the _Branch Specifier_ field:
    * `${GITHUB_BRANCH_HEAD_SHA}`
+1. Click the `Add` button to the `Custom user name/e-mail address`
+   1. Enter a GitHub user and email address.  This user/email address will be used by Jenkins when/if it pushes changes to GitHub 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/d3f574cc-2d0f-465a-b169-0224290ba7c4)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/2f37ce14-6342-46e5-8fa6-39db82ca6f40)
 
 ## Build Triggers
 **Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
 
-1. Select `GitHub Pull Request` 
+1. Select `GitHub Branches` 
 1. Select `Hooks plus Cron with Persisted Data`
 1. Set the _Crontab line_ to desired polled rate, e.g. once a minute: `* * * * *`
 1. Add the following _Trigger Events`
-   * `Pull Request Opened`
-   * `Commit Changed`
-   * `Not mergeable' and select `Skip building unmergeable pull requests`
+   * `Branch Restrictions`
+      * Select `Match branches against pattern criteria`
+      * Enter `develop` for the _Branch Names or Patterns_ field
+   * `Hash Changed`
 1. Accept the default `Experimental` options
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8d19cdd9-5ada-4bfd-9683-d1c77b54469a)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/bee7677d-eb3d-4df0-9b62-48822fa9d553)
 
 ## Build Environment
 1. Select `Add timestamps to the Console Output`
