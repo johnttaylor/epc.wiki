@@ -21,111 +21,75 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
    ![image](https://github.com/johnttaylor/epc/assets/10332392/7eadcec2-61ec-437f-aa99-8e78aa256f35)
 
 ## Source Code Management
-1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential).
-1. Click `Advance` and name the repository
-1. Set the `Branches to build` to **`refs/heads/develop`**
-1. Click the `Add` button to the `Custom user name/e-mail address`
-   1. Enter a GitHub user and email address.  This user/email address will be used by Jenkins when/if it pushes changes to GitHub 
+1. Select `Git`, enter the **SSH** clone URL for the repository, 
+1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/259a3f9b-da9a-42ae-a04e-cb907a4eba83)
+1. Click the `Advance` button.
+   * Enter `epc` in the `Name` field
+   * Enter the following for the _Refspec_ field:
+     * `refs/heads/develop:refs/remotes/origin/develop`
+1. Enter the following for the _Branch Specifier_ field:
+   * `sha1`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8ba5653f-47dd-4a64-9ba1-60cff4d7824b)
 
 ## Build Triggers
-**Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
+**Uncheck** all build triggers
 
-1. Select `GitHub Pull Requests` with the following options
-   * `Hooks plus Cron with Persisted Data`
-   * Crontab line set to: `H/2 * * * *`
-   * Trigger Events: 
-     * `Pull Request Closed`
-     * `Description matched to pattern` trigger with a `Skip build phrase` of: `!MAIN` 
-        * This is needed so that the develop build is **not** trigger when merging the develop-to-main Pull Request.
-   * Accept the default `Experimental` options
+![image](https://github.com/johnttaylor/epc/assets/10332392/06724321-4a6d-4722-bf73-7db241443101)
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/64487e64-04cd-4b45-b3df-55cc3f95474e)
+## Build Environment
+1. Select `Add timestamps to the Console Output`
+1. Select `Terminate a build if it's stuck` and set the timeout to `60` minutes
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/88864979-7ec6-4351-a22e-44c344b84050)
+
 
 ## Build Steps
 **Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
-1. Click the `Add build step` button and select `Execute Windows batch command`
-2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` and the keyword `DEVELOP` to the script.  The `DEVELOP` keyword is used to inform the batch/script file that the build is for the develop branch.
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/36249079-cac4-40f6-b303-586b5b955ffd)
+1. Click the `Add build step` button and select `Execute Windows batch command`
+1. Enter the following command.  Note: Pass the _build number_ from the project's parameter list.
+   * `top\build_all_windoze.bat %MY_BUILD_NUMBER% MAIN`
+1. Click the `Add build` button and select `Execute Windows batch command`
+1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
+   * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/78be6d60-89bf-4c51-9b9c-f10bc5d58560)
 
 ## Post Build Actions
-### Archive the artifacts
-1. Click `Add post-build action` and select `Archive the artifacts`.  
-1. Set the `Files to archive` field to: `_artifacts/*`
+### Archive Artifacts
+1. Click `Add post-build action` and select Archive the artifacts`.  
+2. Enter the following for the _Files to archive' field:
+   * `_artifacts/*`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8e4bb6e6-689d-4e1a-b8c9-948145635499)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/e114f0d4-fbe5-4682-ae43-841d6ea1da26)
 
-### Git Publisher
-1. Click `Add post-build action` and select `Git Publisher`.  
-1. Select `Push Only if Build Succeeds`
+### E-mail Notification
+1. Click `Add post-build action` and select `E-mail Notification`.  
+2. Enter the email address of the technical lead and select `Send e-mail for every unstable build` and `Send separate e-mails to individual who broke the build` options
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
+
+### Code Coverage Report
+1. Click `Add post-build action` and select `Publish Cobertura Coverage Report`.
+2. Enter the following for the `Corbetura xml report pattern`, select `Enable New API`, and accept the defaults for the `Advanced` options.
+   * `**/tests/**/jenkins-gcovr.xml`
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/71d685bb-22e4-45b8-a19d-d704ea2ce861)
+
+### SLOCCount Report
+1. Click `Add post-build action` and select `Publish SCLOCCount analysis results`.
+2. Enter `cloc.xml` in the `SLOCCount reports` field.
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
+
+### Tag the build
+1. Click `Add post-build action` and select `Git Publisher`.
+1. Select `Push Only If Build Succeeds
 1. Click `Add Tag`
-   1. Enter `DEVELOP-${BUILD_NUMBER}` for the `Tag to push` field
-   1. Select `Create new tag`
-   1. Set the `Target remote name` to the same name used when setting up the repository
+   * Enter `DEVELOP-${MY_BUILD_NUMBER} in the _Tag to push` field
+   * Select `Create New Tag`
+   * Enter `epc` in the `Target remote name`.  Note: This is the _Name_ of the repository configured in the _Source Code Management_ step
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/29ca0d6f-b7e1-4404-8ff7-0a1db19789ac)
-
-## Set starting Build Number
-1. Set the starting build to `2000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
-----------------------------
-
-
-# Configure to build the `main` branch
-Start by copying the [CI Build](https://github.com/johnttaylor/epc/wiki/Jenkins---CI-Build).  From the `Dashboard->GM6000` page, select `New Item` from the left hand menu and enter the `CI Build` in the `Copy from` option, then click the `OK` button.
-
-   * Do **NOT** use spaces in the project name.
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/b88c4f9a-f1e5-4f22-a581-5f5a78afe8a6)
-
-
-_Note:_ Only the configuration that is **different** from the CI build is shown.
-
-## Source Code Management
-1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential).
-1. Click `Advance` and name the repository
-1. St the `Branches to build` to **`refs/heads/main`**
-1. Click the `Add` button to the `Custom user name/e-mail address`
-   1. Enter a GitHub user and email address.  This user/email address will be used by Jenkins when/if it pushes changes to GitHub 
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/88aeec92-a0f1-410f-8c6a-4dc49becb13c)
-
-## Build Triggers
-**Note:** The trigger uses a `Cron` job to pull for changes in the GitHub repository.  This is required when the Jenkins server is behind a firewall and does not have a _public_ IP address on the internet (i.e. can't be notified directly by GitHub when a change occurs).
-
-1. Select `GitHub Pull Requests` with the following options
-   * `Hooks plus Cron with Persisted Data`
-   * Crontab line set to: `H/2 * * * *`
-   * Trigger Events: `Pull Request Closed`
-   * Accept the default `Experimental` options
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/c404835c-ddeb-4ff8-90c4-49fb92153c6d)
-
-## Build Steps
-**Note:** There is single batch/script file in the repository that is responsible for building and executing all unit tests.  In addition, the script builds the release and debug version of the target and simulator executables.  
-1. Click the `Add build step` button and select `Execute Windows batch command`
-2. Enter the name of the batch/script file that is responsible for building and executing the unit tests.  Pass the Jenkins `BUILD_NUMBER` and the keyword `MAIN` to the script.  The `MAIN` keyword is used to inform the batch/script file that the build is for the main branch.
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/c94b0e41-81b1-4fc0-b21e-89deaa676611)
-
-## Post Build Actions
-### Archive the artifacts
-1. Click `Add post-build action` and select `Archive the artifacts`.  
-1. Set the `Files to archive` field to: `_artifacts/*`
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8e4bb6e6-689d-4e1a-b8c9-948145635499)
-
-### Git Publisher
-1. Click `Add post-build action` and select `Git Publisher`.  
-1. Select `Push Only if Build Succeeds`
-1. Click `Add Tag`
-   1. Enter `MAIN-${BUILD_NUMBER}` for the `Tag to push` field
-   1. Select `Create new tag`
-   1. Set the `Target remote name` to the same name used when setting up the repository
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/385387e7-c468-43a0-bc4f-d509746fbe22)
-
-
-## Set starting Build Number
-1. Set the starting build to `3000000` by clicking the `-> Set Next Build Number` from the left hand menu.  Click [here](https://github.com/johnttaylor/epc/wiki/Jenkins---Build-Number) for more details about the build number
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/fe67512a-e171-454d-bf8a-28c5db12bb4f)
