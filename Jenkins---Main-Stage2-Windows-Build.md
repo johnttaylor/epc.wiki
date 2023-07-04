@@ -30,6 +30,8 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
      * `refs/heads/develop:refs/remotes/origin/develop`
 1. Enter the following for the _Branch Specifier_ field:
    * `sha1`
+1. Click the `Add` button for _Additional Behaviors_ and select `Custom user name/e-mail address`
+   * Enter the GIT user name and email address that will be used when publishing to the GIT repo
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/d69fc3ae-642e-4232-9ad5-b8231268263f)
 
