@@ -20,12 +20,15 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, 
 1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
-1. Click the `Advance` button and enter the following for the _Refspec_ field:
-   * `refs/heads/develop:refs/remotes/origin/develop`
+
+1. Click the `Advance` button.
+   * Enter `epc` in the `Name` field
+   * Enter the following for the _Refspec_ field:
+     * `refs/heads/develop:refs/remotes/origin/develop`
 1. Enter the following for the _Branch Specificier_ field:
    * `sha1`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/7bdd68b8-35dd-4801-b075-f019f095eaf9)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/8ba5653f-47dd-4a64-9ba1-60cff4d7824b)
 
 ## Build Triggers
 **Uncheck** all build triggers
@@ -77,3 +80,13 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 2. Enter `cloc.xml` in the `SLOCCount reports` field.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
+
+### Tag the build
+1. Click `Add post-build action` and select `Git Publisher`.
+1. Select `Push Only If Build Succeeds
+1. Click `Add Tag`
+   * Enter `DEVELOP-${MY_BUILD_NUMBER} in the _Tag to push` field
+   * Select `Create New Tag`
+   * Enter `epc` in the `Target remote name`.  Note: This is the _Name_ of the repository configured in the _Source Code Management_ step
+
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/fe67512a-e171-454d-bf8a-28c5db12bb4f)
