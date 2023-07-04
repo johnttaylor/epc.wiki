@@ -7,7 +7,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/10544524-b8d1-401a-8587-9e30648956be)
 
-1. Select `This project is parameterized
+1. Select `This project is parameterized`
    1. Add the following `String Parameter`
       * `MY_BUILD_NUMBER`
    1. Add the following `String Parameter`
@@ -21,7 +21,6 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Select `Git`, enter the **SSH** clone URL for the repository, 
 1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
 1. Click the `Advance` button.
-   * Enter `epc` in the `Name` field
    * Enter the following for the _Refspec_ field:
      * `+refs/pull/${GITHUB_PR_NUMBER}/merge:refs/remotes/origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
 1. Enter the following for the _Branch Specifier_ field:
