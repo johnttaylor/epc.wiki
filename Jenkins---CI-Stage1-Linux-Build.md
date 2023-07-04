@@ -27,7 +27,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Add the following _Trigger Events`
    * `Pull Request Opened`
    * `Commit Changed`
-   * `Not mergeable' and select `Skip building unmergeable pull requests`
+   * `Not mergeable` and select `Skip building unmergeable pull requests`
 1. Accept the default `Experimental` options
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/8d19cdd9-5ada-4bfd-9683-d1c77b54469a)
