@@ -63,17 +63,17 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 ### Trigger parameterized build on other projects
 1. Click `Add post-build action` and select `Trigger parameterized build on other projects`.  
-1. Enter the down stream project to build: `CI-Stage2-windows`
+1. Enter the down stream project to build: `Develop-Stage2-windows`
 1. Add the following _Trigger Parameters`
    * `Pass through Git Commit that was built`
    * `Predefined parameters` and then enter the following lines:
       ```
       MY_BUILD_NUMBER=0
-      GITHUB_PR_NUMBER=${GITHUB_PR_NUMBER}
+      sha1=${sha1}
       ```
      
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/98b5a929-72c2-4b3d-8953-c89cf24553af)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/3a98e70d-8db7-42a5-913c-66439395a28a)
 
 
 ## Set starting Build Number
