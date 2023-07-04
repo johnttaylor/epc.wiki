@@ -31,7 +31,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Enter the following for the _Branch Specifier_ field:
    * `sha1`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8ba5653f-47dd-4a64-9ba1-60cff4d7824b)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/d69fc3ae-642e-4232-9ad5-b8231268263f)
 
 ## Build Triggers
 **Uncheck** all build triggers
