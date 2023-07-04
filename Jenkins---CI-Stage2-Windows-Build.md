@@ -46,12 +46,12 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 1. Click the `Add build step` button and select `Execute Windows batch command`
 1. Enter the following command.  Note: Pass the _build number_ from the project's parameter list.
-   * `top\build_all_windoze.bat %MY_BUILD_NUMBER% DEVELOP`
+   * `top\build_all_windoze.bat %MY_BUILD_NUMBER%`
 1. Click the `Add build` button and select `Execute Windows batch command`
 1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/78be6d60-89bf-4c51-9b9c-f10bc5d58560)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/de98647d-c80b-473c-bba8-7b34e2c9136d)
 
 ## Post Build Actions
 ### Archive Artifacts
@@ -79,13 +79,3 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 2. Enter `cloc.xml` in the `SLOCCount reports` field.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/22c13a8b-961b-4040-972d-9d3e2e1dcfa8)
-
-### Tag the build
-1. Click `Add post-build action` and select `Git Publisher`.
-1. Select `Push Only If Build Succeeds
-1. Click `Add Tag`
-   * Enter `DEVELOP-${MY_BUILD_NUMBER} in the _Tag to push` field
-   * Select `Create New Tag`
-   * Enter `epc` in the `Target remote name`.  Note: This is the _Name_ of the repository configured in the _Source Code Management_ step
-
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/fe67512a-e171-454d-bf8a-28c5db12bb4f)
