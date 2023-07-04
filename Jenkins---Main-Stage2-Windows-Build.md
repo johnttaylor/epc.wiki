@@ -10,6 +10,15 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b1aaaef0-5a04-43b1-a7e8-617797df03c0)
 
+1. Select `This project is parameterized
+   1. Add the following `String Parameter`
+      * `MY_BUILD_NUMBER`
+   1. Add the following `String Parameter`
+      * `sha1`
+1. Select `Restrict where this project can be run`
+   * Set the _Label Expression_ to `built-in`
+   
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/7eadcec2-61ec-437f-aa99-8e78aa256f35)
 
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, and select the previous created SSH Key credentials (or click `Add` to create the credential).
