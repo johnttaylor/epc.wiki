@@ -2,33 +2,32 @@
 _Note:_ Only the minimal configuration is show, i.e. additional configuration as needed can be added.
 
 ## General 
-1. Select `Discard old builds` and enter criteria.  Note: The build artifacts will be deleted when old builds are discarded.
+1. Select `Discard old builds` and enter criteria.  Note: only minimal history needs to be kept
 1. Select `GitHub` Project and enter the URL for the GitHub hosted project (without the tree/master or tree/branch part). 
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/39b5f902-9d91-4adc-a75f-8b476ce5b069)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/10544524-b8d1-401a-8587-9e30648956be)
 
 1. Select `This project is parameterized
    1. Add the following `String Parameter`
       * `MY_BUILD_NUMBER`
    1. Add the following `String Parameter`
-      * `sha1`
+      * `GITHUB_PR_NUMBER`
 1. Select `Restrict where this project can be run`
    * Set the _Label Expression_ to `built-in`
    
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/7eadcec2-61ec-437f-aa99-8e78aa256f35)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/392fe81c-7e5b-40ac-b214-67778f890610)
 
 ## Source Code Management
 1. Select `Git`, enter the **SSH** clone URL for the repository, 
 1. Enter the previous created SSH Key credentials (or click `Add` to create the credential)
-
 1. Click the `Advance` button.
    * Enter `epc` in the `Name` field
    * Enter the following for the _Refspec_ field:
-     * `refs/heads/develop:refs/remotes/origin/develop`
-1. Enter the following for the _Branch Specificier_ field:
-   * `sha1`
+     * `+refs/pull/${GITHUB_PR_NUMBER}/merge:refs/remotes/origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
+1. Enter the following for the _Branch Specifier_ field:
+   * `origin-pull/pull/${GITHUB_PR_NUMBER}/merge`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/8ba5653f-47dd-4a64-9ba1-60cff4d7824b)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/90f5cf10-3417-424e-99ca-2e5cca2ccfde)
 
 ## Build Triggers
 **Uncheck** all build triggers
