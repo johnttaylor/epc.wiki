@@ -1,5 +1,6 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
+    * [UI](https://github.com/johnttaylor/epc/wiki/GitHub---UI)
     * [GM6000 SWBOM](https://github.com/johnttaylor/epc/wiki/GM6000---Software-Bill-of-Materials-(SWBOM))
   * [GitHub Projects](https://github.com/johnttaylor/epc/wiki/GitHub---Projects)
     * [Setup](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
