@@ -70,12 +70,13 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/1ac82ac6-d2ce-47e4-b5f7-a1f52a07ce79)
 
-### Code Coverage Report
 1. Click `Add post-build action` and select `Publish Cobertura Coverage Report`.
-2. Enter the following for the `Corbetura xml report pattern`, select `Enable New API`, and accept the defaults for the `Advanced` options.
+2. Enter the following for the `Corbetura xml report pattern`
    * `**/tests/**/jenkins-gcovr.xml`
+3. Do **not** select `Enable New API`
+4. Accept the defaults for the `Advanced` options.
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/71d685bb-22e4-45b8-a19d-d704ea2ce861)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/2574be9f-0996-4ec8-9d3e-e6843b06d1ac)
 
 ### SLOCCount Report
 1. Click `Add post-build action` and select `Publish SCLOCCount analysis results`.
