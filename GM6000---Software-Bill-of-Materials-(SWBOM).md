@@ -8,3 +8,4 @@ The table below listed all of the third-party software/packages that get compile
 | STM32F4-SDK| 1.27.1 | ST Electronics [SDK](https://www.st.com/en/embedded-software/stm32cubef4.html) for the STM32F4 microcontroller family | `xsrc/stm32F4-sdk` | |
 | docopt-cpp | 0.6.3 | [C++ Command Line argument parser](https://github.com/docopt/docopt.cpp) | `xsrc/docopt-cpp` | This code is only used for Windows and Linux executables.|
 | BetterENUM | 0.11.3 | [Reflective compile-time enum library with clean syntax, in a single header file, and without dependencies.](https://github.com/aantron/better-enums)| `src/Cpl/Type/enum.h` | Is included as part of the `colony.core` package. |
+| pimoroni-pico | 1.19.7-1 | [Graphics Libraries and supporting drivers](https://github.com/pimoroni/pimoroni-pico) | `xsrc/pimoroni` | The library has been ported to be platform independent.|
