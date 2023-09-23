@@ -50,7 +50,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
 
-   ![image](https://github.com/johnttaylor/epc/assets/10332392/9644b88e-aa07-4d3d-a27d-20a626725084)
+   ![image](https://github.com/johnttaylor/epc/assets/10332392/c6fab467-225c-4c10-a62f-85cfd6cb23cc)
 
 ## Post Build Actions
 ### Archive Artifacts
