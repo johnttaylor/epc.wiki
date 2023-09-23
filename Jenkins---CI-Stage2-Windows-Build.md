@@ -45,7 +45,7 @@ _Note:_ Only the minimal configuration is show, i.e. additional configuration as
 
 1. Click the `Add build step` button and select `Execute Windows batch command`
 1. Enter the following command.  Note: Pass the _build number_ from the project's parameter list.
-   * `top\build_all_windoze.bat %MY_BUILD_NUMBER%`
+   * `top\build_all_windows.bat %MY_BUILD_NUMBER%`
 1. Click the `Add build` button and select `Execute Windows batch command`
 1. Enter the following command.  _Note_: Replace the `c:\bin` path with the location of where the `cloc` executable was downloaded/stored.
    * `c:\bin\cloc-1.96.exe --exclude-lang=xml,md,py,txt --exclude-dir=_0test,Catch,Bsp --exclude-list-file=top\cloc-exclude-list.txt --by-file --xml --out=cloc.xml src`
