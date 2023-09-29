@@ -8,6 +8,7 @@ Two initial decisions you will need to make that will have a long-term impact on
 
 <!---
 I recommend that you use VMs for your development and build machines. While there are inevitable quirks and workarounds when working with VMs, in the long run their advantages and flexibility nearly always outweigh the inconveniences. 
+-->
 
 <img align="right" width="300" height="275" src="https://github.com/johnttaylor/epc/assets/67554839/d447dac1-d240-4e2b-b181-cf59b639f53e">
 
