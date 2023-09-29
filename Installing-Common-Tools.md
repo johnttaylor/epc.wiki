@@ -1,7 +1,14 @@
 The following tools are required for developing software for the GM6000, and they should be installed on both the development machine and the build server.
 
-* [python](installing-python)
-* [Git](installing-git)
+[Python](#installing-python)
+[Git](#installing-git)
+[Doxygen](#installing-doxygen)
+[Graphviz](#installing-graphviz)
+[Microsoft Help Compiler](#installing-the-microsoft-help-compiler)
+[gcovr](#installing-gcovr)
+[pexpect](#installing-pexepect)
+[MinGW-w64 Compiler (aka GCC for Windows)](#installing-mingw-w64-compiler-aka-gcc-for-windows)
+[Visual Studio](#installing-visual-studio)
 
 **NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
