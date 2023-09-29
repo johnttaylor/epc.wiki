@@ -1,7 +1,7 @@
 In addition to the common developer tools, all of the following tools are required for the **build server** machine:
 
 
-**NOTE:** See this [page](https://github.com/johnttaylor/epc/wiki/Tools) for the canonical version of each tool being installed.
+**NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
 ## Jenkins
 Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for install instructions.
