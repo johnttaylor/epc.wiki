@@ -1,4 +1,4 @@
-In addition to the common developer tools, the following tools need to be installed on the development machine. 
+In addition to the [common developer tools](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Common), the following tools need to be installed on the **development **machine. 
 
 * [STM32 Cube IDE](#stm32-cube-ide)
 * [STM32 Cube MX](#stm32-cube-mx)
