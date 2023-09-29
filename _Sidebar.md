@@ -6,7 +6,7 @@
   * [GitHub Projects](https://github.com/johnttaylor/epc/wiki/GitHub---Projects)
     * [Setup](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
-    * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Common-Build-Tools) 
+    * [Installing Common Build Tools](https://github.com/johnttaylor/epc/wiki/Common-Build-Tools) 
     * [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
