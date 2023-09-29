@@ -11,6 +11,32 @@ Two initial decisions you will need to make that will have a long-term impact on
 -->
 The development environment for the GM6000 project consists of Windows and Linux machines. It is possible, of course, to have the development environment be exclusively Linux; you just need to install the Linux counterparts of all the Windows tools specified here. However, for the GM6000 exercise, the focus is strictly on the combined Windows and Linux environment.
 
+Here is a summary of what tools need to be installed on the development machine and the build machine:
+
+|Developer Machine|Build Machine|
+|-----------------|-------------|
+|Python|Python|
+|Git|Git|
+|Doxygen|Doxygen|
+|Graphviz|Graphviz|
+|Microsoft Help Compiler|icrosoft Help Compiler|
+|gcovr|gcovr|
+|pexepec|pexepec|
+|Cloc|Cloc|
+|7-Zip|7-Zip|
+|MinGW-w64 Compiler|inGW-w64 Compiler|
+|Visual Studio|Visual Studio|
+||Jenkins|
+||Cloc|
+||7-Zip|
+|STM32 Cube IDE||
+|STM32 Cube MX||
+|Outcast||
+|Segger J-Link tools||
+|Segger Ozone Debugger||
+|Segger SystemView||
+|[Cadifra UML Editor]||
+
 Instruction for setting up and configuring the build server and the developer environment.  
 1. For the Windows build machine that hosts Jenkins, all of the tools under the [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools) need to be installed. 
 2. For a developer's Windows machine - __most__ of the tools [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools) should be installed.  The tools that are **not needed** for the developers environment will be called.  **All** of the tools under [Install Local Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Local-Tools) should be installed as part of the developer environment
