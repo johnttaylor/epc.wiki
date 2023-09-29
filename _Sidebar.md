@@ -7,7 +7,7 @@
     * [Setup](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
     * [Installing Developer Tools: Common](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Common)
-    * [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Build-Machine-Tools) 
+    * [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Build-Machine) 
     * [Installing Developer Tools: Development Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Development-Machine)
       * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
