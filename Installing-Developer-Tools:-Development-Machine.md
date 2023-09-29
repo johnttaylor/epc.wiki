@@ -1,6 +1,6 @@
 The following tools are required for developing software for the GM6000.  All of these tools **only** need to be installed on the developers' local PCs (i.e. not needed for the build server).
 
-**NOTE:** See this [page](https://github.com/johnttaylor/epc/wiki/Tools) for the canonical version of each tool being installed.
+**NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
 ## STM32 Cube IDE
 The IDE is only needed if you plan on programming and debugging the Nucleo-F413ZH development board using the ST tools.  Note: The recommendation is to **Segger tools** (J-Link & Ozone) instead of the ST tools.
