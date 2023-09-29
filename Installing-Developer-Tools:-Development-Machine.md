@@ -1,4 +1,13 @@
-The following tools are required for developing software for the GM6000.  All of these tools **only** need to be installed on the developers' local PCs (i.e. not needed for the build server).
+In addition to the common developer tools, the following tools need to be installed on the development machine. 
+
+* [STM32 Cube IDE](#stm32-cube-ide)
+* [STM32 Cube MX](#stm32-cube-mx)
+* [Outcast](#outcast)
+* [Segger J-Link Tools](#segger-j-link-tools)
+* [Segger Ozone Debugger](#segger-ozone-debugger)
+* [Segger SystemView](#segger-systemview)
+* [Cadifra UML Editor](#cadifra-uml-editor)
+* [SinelaboreRT UML State Diagrams](#sinelaborert-uml-state-diagrams)
 
 **NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
