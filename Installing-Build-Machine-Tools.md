@@ -1,4 +1,4 @@
-In addition to the common developer tools, all of the following tools are required for the **build server** machine:
+In addition to the [common developer tools](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Common), all of the following tools are required for the **build server** machine:
 
 
 **NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
