@@ -40,8 +40,7 @@ The configuration of the build machine and the developer machine share some comm
 |Segger SystemView||
 |[Cadifra UML Editor]||
 
-
-* [Install Build Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Build-Tools)
-  * [GIT Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
-  * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
-* [Install Local Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Local-Tools)
+## Next Steps
+* [Installing Developer Tools: Common](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Common)
+* [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Build-Machine) 
+* [Installing Developer Tools: Development Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Development-Machine)
