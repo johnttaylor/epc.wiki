@@ -11,7 +11,6 @@
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
     * [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Build-Machine) 
     * [Installing Developer Tools: Development Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Development-Machine)
-    * [Install Local Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Local-Tools)
   * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Things-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
