@@ -30,8 +30,10 @@ The following tools are required for developing software for the GM6000, and the
 1. Select **Install**.
 ![image](https://github.com/johnttaylor/epc/assets/10332392/adcb95a8-9be0-458a-bbf6-9c38b672888c)
 
-   * Note: After you installed python: If when you start python from a terminal window and it launches the browser to Microsoft Store web page see this [link](https://stackoverflow.com/questions/58754860/cmd-opens-windows-store-when-i-type-python) on how to correct the application association.
+1. Select **Close**.
+1. Verify the installation by opening Command Prompt and entering `python --version`.
 
+**Note**: In some cases, the installation program may not set the application association correctly, and Windows will open the Microsoft store when you try to run Python from a command prompt. Refer to this [link](https://stackoverflow.com/questions/58754860/cmd-opens-windows-store-when-i-type-python) for information on how to correct the application association.
 
 ## Installing Git
 Click [here](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install) for install instructions
