@@ -23,7 +23,7 @@ The following tools are required for developing software for the GM6000, and the
 ![image](https://github.com/johnttaylor/epc/assets/10332392/2a9f5a0f-6c45-4802-9931-d07ad56a64b5)
 
 1. On the Advanced Options page, select **Install Python 3.11 for all users**.
-> This selects the first five advanced options. Downloading debugging symbols and binaries is optional.
+    This selects the first five advanced options. Downloading debugging symbols and binaries is optional.
 1. Leave the default installation location.
 1. Select **Install**.
 ![image](https://github.com/johnttaylor/epc/assets/10332392/adcb95a8-9be0-458a-bbf6-9c38b672888c)
