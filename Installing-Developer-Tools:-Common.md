@@ -13,21 +13,20 @@ The following tools are required for developing software for the GM6000, and the
 **NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
 # Installing Python
-1. Download [Python 3.11](https://www.python.org/downloads/)
+1. Download [Python 3.11](https://www.python.org/downloads/).
 1. Run the **python-3.11.•-amd64.exe** install program.
 1. Select **Add python.exe to PATH**.
 1. Select **Customize installation**.
 ![image](https://github.com/johnttaylor/epc/assets/10332392/0ec36dc2-11b8-4b72-b3e7-3741d8ccdd00)
+
 1. On the Optional Features page, select all available options and then select **Next**.
 ![image](https://github.com/johnttaylor/epc/assets/10332392/2a9f5a0f-6c45-4802-9931-d07ad56a64b5)
+
 1. On the Advanced Options page, select **Install Python 3.11 for all users**.
-   This selects the first five advanced options. Downloading debugging symbols and binaries is optional.
+> This selects the first five advanced options. Downloading debugging symbols and binaries is optional.
 1. Leave the default installation location.
-
-
-      ![image](https://github.com/johnttaylor/epc/assets/10332392/adcb95a8-9be0-458a-bbf6-9c38b672888c)
-
 1. Select **Install**.
+![image](https://github.com/johnttaylor/epc/assets/10332392/adcb95a8-9be0-458a-bbf6-9c38b672888c)
 
    * Note: After you installed python: If when you start python from a terminal window and it launches the browser to Microsoft Store web page see this [link](https://stackoverflow.com/questions/58754860/cmd-opens-windows-store-when-i-type-python) on how to correct the application association.
 
