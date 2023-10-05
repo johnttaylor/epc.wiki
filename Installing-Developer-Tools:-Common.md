@@ -10,7 +10,7 @@ The following tools are required for developing software for the GM6000, and the
 * [MinGW-w64 Compiler (aka GCC for Windows)](#installing-mingw-w64-compiler-aka-gcc-for-windows)
 * [Visual Studio](#installing-visual-studio)
 
-**NOTE**: Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
+**Note**: Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
 # Installing Python
 1. Download [Python 3.11](https://www.python.org/downloads/).
