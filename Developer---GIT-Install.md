@@ -1,6 +1,8 @@
-1. Download the Windows client for git from [here](https://git-scm.com/downloads) and the run the installer
-
-1. Accept the default options for the `Select Components` page
+1. Go to the [Git Downloads](https://git-scm.com/downloads) page and download the lastest 64-bit Windows client.
+1. Run the installer and allow it make changes to your machine.
+1. On the GNU GPL page, select **Next**.
+1. Set the install destination and select **Next**.
+1. Accept the default options for the **Select Components** page select **Next**.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b5d26dab-36e7-4f2f-b8cb-15dcadfb7ac4)
 
