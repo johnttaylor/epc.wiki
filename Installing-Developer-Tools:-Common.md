@@ -39,13 +39,17 @@ The following tools are required for developing software for the GM6000, and the
 Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install) instructions.
 
 ## Installing Doxygen
-1. Download Doxygen from [here](https://www.doxygen.nl/download.html) 
-2. Run the installer and accept the default install options
-3. Add the Doxygen executable (e.g. `C:\Program Files\doxygen\bin\doxygen.exe`) to the Windows command path.
+1. Go to the [Doxygen Downloads](https://www.doxygen.nl/download.html) and download the latest **binary distribution for Windows (64-bit version)** install program.
+1. Run the installer and allow the installation program to make changes to your machine.
+1. Accept the license agreement and select **Next.**
+1. Accept the default install options by selecting **Next** on the pages that follow.
+1. Select **Install* and then select **Next**.
+1. Select **Finish**.
+1. Add the path to doxygen.exe to the system variables PATH. (e.g.    to the Windows command path.
 
-**Note:** How Doxygen is used requires the additional tools to be installed
-  * Graphviz - for drawing directed graphs
-  * Microsoft Help Compiler - for compiling all of the HTML pages into a single `.chm` Windows help file.
+**Note:** You will need to install the following tools to use Doxygen:
+  * Graphviz &mdash; for drawing directed graphs
+  * Microsoft Help Compiler &mdash; for compiling all of the HTML pages into a single `.chm` Windows help file.
 
 ## Installing Graphviz
 1. Download Graphviz from [here](https://graphviz.org/download/) 
