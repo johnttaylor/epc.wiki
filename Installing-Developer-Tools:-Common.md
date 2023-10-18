@@ -43,9 +43,9 @@ Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Dev
 1. Run the installer and allow the installation program to make changes to your machine.
 1. Accept the license agreement and select **Next.**
 1. Accept the default install options by selecting **Next** on the pages that follow.
-1. Select **Install* and then select **Next**.
+1. Select **Install** and then select **Next**.
 1. Select **Finish**.
-1. Add the path to doxygen.exe to the system variables PATH. (e.g.    to the Windows command path.
+1. Add the path to `doxygen.exe` to the system variables PATH (e.g., C:\Program Files\doxygen\bin\).
 
 **Note:** You will need to install the following tools to use Doxygen:
   * Graphviz &mdash; for drawing directed graphs
