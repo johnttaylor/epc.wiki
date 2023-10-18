@@ -1,7 +1,7 @@
 The following tools are required for developing software for the GM6000, and they should be installed on both the development machine and the build server.
 
 * [Python](#installing-python)
-* [Git](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install)
+* [Git](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install)
 * [Doxygen](#installing-doxygen)
 * [Graphviz](#installing-graphviz)
 * [Microsoft Help Compiler](#installing-the-microsoft-help-compiler)
@@ -36,7 +36,7 @@ The following tools are required for developing software for the GM6000, and the
 **Note**: In some cases, the installation program may not set the application association correctly, and Windows will open the Microsoft store when you try to run Python from a command prompt. Refer to this [link](https://stackoverflow.com/questions/58754860/cmd-opens-windows-store-when-i-type-python) for information on how to correct the application association.
 
 ## Installing Git
-Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Developer---GIT-Install) instructions.
+Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install) instructions.
 
 ## Installing Doxygen
 1. Download Doxygen from [here](https://www.doxygen.nl/download.html) 
