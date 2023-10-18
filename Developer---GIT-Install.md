@@ -2,12 +2,11 @@
 1. Run the installer and allow it make changes to your machine.
 1. On the GNU GPL page, select **Next**.
 1. Set the install destination and select **Next**.
-1. Accept the default options for the **Select Components** page select **Next**.
+1. Accept the default options for the **Select Components** page and select **Next**.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/b5d26dab-36e7-4f2f-b8cb-15dcadfb7ac4)
 
-
-1. Select `VIM` or your favorite editor
+1. Select **VIM** for your favorite editor and select **Next**.
 
    ![image](https://github.com/johnttaylor/epc/assets/10332392/69846cf7-0516-42d5-9c0d-417b90487f69)
 
