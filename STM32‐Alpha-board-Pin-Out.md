@@ -25,8 +25,8 @@
 ## CN8 Header
 | Header Pin# | MCU Pin | Type | Function |
 | :---------: | :-----: | :--: | :------: |
-| 4 | --- | out | 3.3V |
-| 5| ---| out | 5V |
+| 4 | --- | PWR| 3.3V |
+| 5| ---| PWR | 5V |
 
 ## CN9 Header
 | Header Pin# | MCU Pin | Type | Function |
