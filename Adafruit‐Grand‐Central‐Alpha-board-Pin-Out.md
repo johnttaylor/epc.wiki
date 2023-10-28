@@ -5,20 +5,20 @@
 | SDA | PB20| PIN_WIRE_SDA | bi-directional | DATA I2C |
 | AREF | PA03 | --- | Analog Reference | Not-Used |
 | GND | --- | ---| GND | Ground |
-| 12 | PB00 | PIN_D12_BUTTON_A | in | Input Button A |
-| 11 | PB23 | PIN_D11_BUTTON_B | in | Input Button B |
-| 10 | PB22 | PIN_D10_BUTTON_X | in | Input Button X |
-| 9 | PB02 | PIN_D9_BUTTON_Y | in | Input Button Y |
+| 12 | PB00 | PIN_BUTTON_A | in | Input Button A |
+| 11 | PB23 | PIN_BUTTON_B | in | Input Button B |
+| 10 | PB22 | PIN_BUTTON_X | in | Input Button X |
+| 9 | PB02 | PIN_BUTTON_Y | in | Input Button Y |
 
 ## IOL Header (Digital Pins 7-0)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
-| 7 | PD21 | PIN_D7_RESET_LCD | out | Reset LCD Controller |
-| 6 | PD20 | PIN_D6_DC_LCD | out | DC for the LCD Controller |
-| 5 | PC21 | PIN_D5_PWM_LED_RED | out | PWM RGB-LED: RED |
-| 4 | PC20 | PIN_D4_PWM_LED_GREEN | out | PWM RGB-LED: GREEN |
-| 3 | PC19 | PIN_D3_PWM_LED_BLUE | out | PWM RGB-LED: BLUE |
-| 2 | PC18 | PIN_D2_PWM_LCD_BACKLIGHT | out | PWM LCD Backlight |
+| 7 | PD21 | PIN_RESET_LCD | out | Reset LCD Controller |
+| 6 | PD20 | PIN_DC_LCD | out | DC for the LCD Controller |
+| 5 | PC21 | PIN_PWM_LED_RED | out | PWM RGB-LED: RED |
+| 4 | PC20 | PIN_PWM_LED_GREEN | out | PWM RGB-LED: GREEN |
+| 3 | PC19 | PIN_PWM_LED_BLUE | out | PWM RGB-LED: BLUE |
+| 2 | PC18 | PIN_PWM_LCD_BACKLIGHT | out | PWM LCD Backlight |
 
 ## JP2 Header (Digital Pins 22-53)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
