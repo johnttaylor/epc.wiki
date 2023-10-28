@@ -1,14 +1,12 @@
 # Work in progress ....
 
-## ICSP Header (SPI header near the MCU)
+## JP2 Header (Digital Pins 22-53)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
-| 1 | PD11 | PIN_SPI_MISO | in | Not-Used |
-| 2 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller|
-| 3 | RESET | --- | in | Not-Used |
-| 4 | --- | --- | PWR| 5V |
-| 5 | PD08 | PIN_SPI_MOSI | out | MOSI for the LCD Controller |
-| 6 | --- | --- | GND | Ground |
+| 51 | PD08 | PIN_SPI_MOSI | out | MOSI for the LCD Controller |
+| 52 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller |
+| 53 | PD19 | PIN_CS_LCD | out| CS to the LCD Controller |
+
 
 ## IOH Header (Digital Pins 13-8)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
@@ -21,8 +19,6 @@
 | 12 | PB00 | PIN_BUTTON_B | in | Input Button B |
 | 11 | PB23 | PIN_BUTTON_X | in | Input Button X |
 | 10 | PB22 | PIN_BUTTON_Y | in | Input Button Y |
-| 9 | PB02 | --- | ---| Not-Used |
-| 8 | PB18 | PIN_CS_LCD | out| CS to the LCD Controller |
 
 ## IOL Header (Digital Pins 7-0)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
