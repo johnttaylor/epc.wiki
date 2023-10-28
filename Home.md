@@ -1,7 +1,7 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
     * [Alpha (STM32) Board Pin Out](https://github.com/johnttaylor/epc/wiki/STM32‐Alpha-board-Pin-Out)
-    * [Alpha (Atmel) Board Pin Out](https://github.com/johnttaylor/epc/wiki/Adafruit‐Grand‐Central‐Alpha board-Pin-Out)
+    * [Alpha (Atmel) Board Pin Out](https://github.com/johnttaylor/epc/wiki/Adafruit‐Grand‐Central‐Alpha-board-Pin-Out)
     * [UI](https://github.com/johnttaylor/epc/wiki/GitHub---UI)
       * [Wireframes](https://github.com/johnttaylor/epc/wiki/UI-‐-Wireframes)
     * [GM6000 SWBOM](https://github.com/johnttaylor/epc/wiki/GM6000---Software-Bill-of-Materials-(SWBOM))
