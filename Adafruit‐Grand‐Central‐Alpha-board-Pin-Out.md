@@ -6,7 +6,7 @@
 | 1 | PD11 | MISO| in | Not-Used |
 | 2 | PD09| SCK | out | SCLK for the LCD Controller|
 | 3 | --- | --- | --- | Not-Used |
-| 4 | --- | --- | out | 5V |
+| 4 | --- | --- | PWR| 5V |
 | 5 | PD08 | MOSI | out | MOSI for the LCD Controller |
 | 6 | --- | --- | GND | Ground |
 
