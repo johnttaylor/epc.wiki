@@ -1,7 +1,7 @@
 # Work in progress ....
 
 ## ICSP Header (SPI header near the MCU)
-| Header Pin# | MCU Pin | Arduino Symbol |Type | Function |
+| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
 | 1 | PD11 | PIN_SPI_MISO | in | Not-Used |
 | 2 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller|
@@ -17,10 +17,12 @@
 | SDA | PB20| PIN_WIRE_SDA | bi-directional | DATA I2C |
 | AREF | PA03 | --- | Analog Reference | Not-Used |
 | GND | --- | ---| GND | Ground |
-| 13 | PF13 | PIN_BUTTON_A | in | Input Button A |
-| 12 | PE9 | PIN_BUTTON_B | in | Input Button B |
-| 11 | PF11 | PIN_BUTTON_X | in | Input Button X |
-| 10 | PF14 | PIN_BUTTON_Y | in | Input Button Y |
+| 13 | PB01 | PIN_BUTTON_A | in | Input Button A |
+| 12 | PB00 | PIN_BUTTON_B | in | Input Button B |
+| 11 | PB23 | PIN_BUTTON_X | in | Input Button X |
+| 10 | PB22 | PIN_BUTTON_Y | in | Input Button Y |
+| 9 | PB02 | --- | ---| Not-Used |
+| 8 | PB18 | PIN_CS_LCD | out| CS to the LCD Controller |
 
 ## IOL Header (Digital Pins 7-0)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
