@@ -1,13 +1,3 @@
-# Work in progress ....
-
-## JP2 Header (Digital Pins 22-53)
-| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
-| :---------: | :-----: | :---------: | :--: | :------: |
-| 51 | PD08 | PIN_SPI_MOSI | out | MOSI for the LCD Controller |
-| 52 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller |
-| 53 | PD19 | PIN_CS_LCD | out| CS to the LCD Controller |
-
-
 ## IOH Header (Digital Pins 13-8)
 | Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
@@ -29,3 +19,12 @@
 | 4 | PC20 | PIN_PWM_LED_GREEN | out | PWM RGB-LED: GREEN |
 | 3 | PC19 | PIN_PWM_LED_BLUE | out | PWM RGB-LED: BLUE |
 | 2 | PC18 | PIN_PWM_LCD_BACKLIGHT | out | PWM LCD Backlight |
+
+## JP2 Header (Digital Pins 22-53)
+| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
+| :---------: | :-----: | :---------: | :--: | :------: |
+| 51 | PD08 | PIN_SPI_MOSI | out | MOSI for the LCD Controller |
+| 52 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller |
+| 53 | PD10 | PIN_CS_LCD | out| CS to the LCD Controller |
+
+
