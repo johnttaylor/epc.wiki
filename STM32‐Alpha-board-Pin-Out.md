@@ -4,7 +4,7 @@
 | 2 | PB8 | out | PWM LCD Backlight |
 | 4 | PB9 | out | PWM RGB-LED: RED |
 | 6 | --- | --- | not-used |
-| 8 | GND | GND | Ground |
+| 8 | --- | GND | Ground |
 | 10 | PA5 | out | SCLK for the LCD Controller|
 | 12 | PA6 | out | CS for the LCD Controller|
 | 14 | PA7 | in| MOSI for the LCD Controller |
@@ -33,4 +33,4 @@
 | :---------: | :-----: | :--: | :------: |
 | 19 | PF1 | out | SCLK I2C |
 | 21 | PF0| bi-directional | DATA I2C |
-| 23| GND | GND | Ground |
+| 23| --- | GND | Ground |
