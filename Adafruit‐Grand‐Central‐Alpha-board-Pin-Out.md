@@ -1,5 +1,5 @@
 ## IOH Header (Digital Pins 13-8)
-| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
+| Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
 | SCL | PB21 | PIN_WIRE_SCL | out | SCLK I2C |
 | SDA | PB20| PIN_WIRE_SDA | bi-directional | DATA I2C |
@@ -11,7 +11,7 @@
 | 9 | PB02 | PIN_BUTTON_Y | in | Input Button Y |
 
 ## IOL Header (Digital Pins 7-0)
-| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
+| Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
 | 7 | PD21 | PIN_RESET_LCD | out | Reset LCD Controller |
 | 6 | PD20 | PIN_DC_LCD | out | DC for the LCD Controller |
@@ -21,7 +21,7 @@
 | 2 | PC18 | PIN_PWM_LCD_BACKLIGHT | out | PWM LCD Backlight |
 
 ## JP2 Header (Digital Pins 22-53)
-| Header Pin# | MCU Pin | Arduino/BSP Symbol |Type | Function |
+| Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
 | 51 | PD08 | PIN_SPI_MOSI | out | MOSI for the LCD Controller |
 | 52 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller |
