@@ -12,7 +12,7 @@
 * [SEGGER Convert ST-LINK to JLink](#SEGGER-Convert-ST-Link-to-JLink)
 * [SEGGER SystemView User Guide](https://github.com/johnttaylor/epc/files/13233048/UM08027_SystemView.pdf)
 * [Sitronix ST7789V LCD Controller Datasheet](https://github.com/johnttaylor/epc/files/13233094/ST7789V_v1.6.-.LCD.Controller.pdf)
-* STM32 Cube IDE User Guide
+* [STM32 Cube IDE User Guide](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
 * [STM32 MX IDE User Guide](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
 * [STM32 Nucleo-144 Boards (F413ZH) User Manual](https://github.com/johnttaylor/epc/files/13233025/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)
 * [STM32F4 HAL and low-layer drivers User Manual](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
@@ -45,7 +45,8 @@
 *
 
 #### STM32 Cube IDE User Guide
-* [Uploading en.DM00629856-STM32 Cube IDE.pdf…]()
+* [PDF](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
+
 
 #### STM32 MX IDE User Guide
 * [PDF](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
