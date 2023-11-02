@@ -1,7 +1,7 @@
 # Index to items
-* [AP2502 - LCD Backlight Controller](BCD-AP2502--LCD-Backlight-Controller)
-* [ARM Instruction Set](ARM-Instruction-Set)
-* [Grand Central M4 Express - Adafruit documentation](Grand-Central-M4-Express----Adafruit-documentation)
+* [AP2502 - LCD Backlight Controller](#BCD-AP2502--LCD-Backlight-Controller)
+* [ARM Instruction Set](#ARM-Instruction-Set)
+* [Grand Central M4 Express - Adafruit documentation](#Grand-Central-M4-Express----Adafruit-documentation)
 * [Grand Central M4 Express - Pinout](#Grand-Central-M4-Express----Pinout)
 * [Grand Central M4 Express - Schematic page 1](Grand-Central-M4-Express----Schematic-page-1)
 * [Grand Central M4 Express - Schematic page 2](Grand-Central-M4-Express----Schematic-page-2)
