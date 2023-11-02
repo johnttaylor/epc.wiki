@@ -5,7 +5,7 @@
 * [Grand Central M4 Express - Pinout](#Grand-Central-M4-Express---Pinout)
 * [Grand Central M4 Express - Schematic page 1](#Grand-Central-M4-Express---Schematic-page-1)
 * [Grand Central M4 Express - Schematic page 2](#Grand-Central-M4-Express---Schematic-page-2)
-* [Microchip ATSAMD5x Datasheet]
+* [Microchip ATSAMD5x Datasheet](https://github.com/johnttaylor/epc/files/13238775/SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf)
 * [Pico Display Schematic](https://github.com/johnttaylor/epc/files/13233000/pico_display_pack_schematic.pdf)
 * [Onsemi CAT24C512 - Serial I2C EEPROM](https://github.com/johnttaylor/epc/files/13232996/CAT24C512-D.PDF)
 * [SEGGER JFlash User Guide]
@@ -23,7 +23,7 @@
 * [AP2502 - LCD backlight controller.pdf](https://github.com/johnttaylor/epc/files/13232989/AP2502.-.LCD.backlight.controller.pdf)
 
 #### Microchip ATSAMD5x Datasheet
-* [Uploading SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf…]()
+* [SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf](https://github.com/johnttaylor/epc/files/13238775/SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf)
 
 #### Onsemi CAT24C512 - Serial I2C EEPROM Datasheet
 * [CAT24C512-D.PDF](https://github.com/johnttaylor/epc/files/13232996/CAT24C512-D.PDF)
