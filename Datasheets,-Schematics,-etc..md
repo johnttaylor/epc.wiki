@@ -8,7 +8,7 @@
 * [Microchip ATSAMD5x Datasheet](https://github.com/johnttaylor/epc/files/13238775/SAM-D5x-E5x-Family-Data-Sheet-DS60001507.pdf)
 * [Pico Display Schematic](https://github.com/johnttaylor/epc/files/13233000/pico_display_pack_schematic.pdf)
 * [Onsemi CAT24C512 - Serial I2C EEPROM](https://github.com/johnttaylor/epc/files/13232996/CAT24C512-D.PDF)
-* [SEGGER JFlash User Guide]
+* [SEGGER JFlash User Guide](https://github.com/johnttaylor/epc/files/13243301/UM08003-segger.jflash.user.manual.pdf)
 * [SEGGER Convert ST-LINK to JLink](#SEGGER-Convert-ST-Link-to-JLink)
 * [SEGGER SystemView User Guide](https://github.com/johnttaylor/epc/files/13233048/UM08027_SystemView.pdf)
 * [Sitronix ST7789V LCD Controller Datasheet](https://github.com/johnttaylor/epc/files/13233094/ST7789V_v1.6.-.LCD.Controller.pdf)
@@ -29,7 +29,8 @@
 * [CAT24C512-D.PDF](https://github.com/johnttaylor/epc/files/13232996/CAT24C512-D.PDF)
 
 #### SEGGER JFlash User Guide
-* 
+* [UM08003-segger jflash user manual.pdf](https://github.com/johnttaylor/epc/files/13243301/UM08003-segger.jflash.user.manual.pdf)
+
 
 #### SEGGER SystemView User Guide
 * [UM08027_SystemView.pdf](https://github.com/johnttaylor/epc/files/13233048/UM08027_SystemView.pdf)
@@ -61,6 +62,8 @@
 
 #### SEGGER Convert ST-LINK to JLink
 * [Download tool and instructions](https://www.segger.com/products/debug-probes/j-link/models/other-j-links/st-link-on-board/) for converting a eval board's onboard ST-LINK firmware to JLink firmware
+
+
 # Schematics & Pinouts
 
 #### Pico Display Pack
