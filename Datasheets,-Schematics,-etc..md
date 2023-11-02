@@ -1,12 +1,12 @@
 # Index to items
-* [AP2502 - LCD Backlight Controller](#BCD-AP2502--LCD-Backlight-Controller)
+* [AP2502 - LCD Backlight Controller](#BCD-AP2502---LCD-Backlight-Controller)
 * [ARM Instruction Set](#ARM-Instruction-Set)
 * [Grand Central M4 Express - Adafruit documentation](https://github.com/johnttaylor/epc/files/13232865/adafruit-grand-central.pdf)
 * [Grand Central M4 Express - Pinout](#Grand-Central-M4-Express---Pinout)
-* [Grand Central M4 Express - Schematic page 1](Grand-Central-M4-Express----Schematic-page-1)
-* [Grand Central M4 Express - Schematic page 2](Grand-Central-M4-Express----Schematic-page-2)
-* [Grand Central M4 Express - Schematic page2](Schematic-Page-2-for-the-Adafruit--Grand--Central--M4--Express)
-* [Onsemi CAT24C512 - Serial I2C EEPROM](Onsemi-CAT24C512----Serial-I2C-EEPROM)
+* [Grand Central M4 Express - Schematic page 1](Grand-Central-M4-Express---Schematic-page-1)
+* [Grand Central M4 Express - Schematic page 2](Grand-Central-M4-Express---Schematic-page-2)
+* [Grand Central M4 Express - Schematic page2](Schematic-Page-2-for-the-Adafruit--Grand-Central-M4-Express)
+* [Onsemi CAT24C512 - Serial I2C EEPROM](Onsemi-CAT24C512---Serial-I2C-EEPROM)
 # Datasheets
 ### BCD AP2502 - LCD Backlight Controller
 ### Onsemi CAT24C512 - Serial I2C EEPROM
@@ -21,6 +21,6 @@
 # Other
 ### ARM Instruction Set
 
-### Grand Central M4 Express - Adafruit documentation
+### [Grand Central M4 Express - Adafruit documentation](https://github.com/johnttaylor/epc/files/13232865/adafruit-grand-central.pdf)
 [adafruit-grand-central.pdf](https://github.com/johnttaylor/epc/files/13232865/adafruit-grand-central.pdf)
 
