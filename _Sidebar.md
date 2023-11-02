@@ -5,6 +5,7 @@
     * [UI](https://github.com/johnttaylor/epc/wiki/GitHub---UI)
       * [Wireframes](https://github.com/johnttaylor/epc/wiki/UI-‐-Wireframes)
     * [GM6000 SWBOM](https://github.com/johnttaylor/epc/wiki/GM6000---Software-Bill-of-Materials-(SWBOM))
+  * [Datasheets, Schematics, etc.](https://github.com/johnttaylor/epc/wiki/Datasheets,-Schematics,-etc.)
   * [GitHub Projects](https://github.com/johnttaylor/epc/wiki/GitHub---Projects)
     * [Setup](https://github.com/johnttaylor/epc/wiki/GitHub-Projects---Setup)
   * [Developer Environment](https://github.com/johnttaylor/epc/wiki/Development-Environment)
