@@ -16,7 +16,7 @@
 * [STM32 MX IDE User Guide](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
 * [STM32 Nucleo-144 Boards (F413ZH) User Manual](https://github.com/johnttaylor/epc/files/13233025/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)
 * [STM32F4 HAL and low-layer drivers User Manual](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
-* [STM32F413x Datasheet]
+* [STM32F413x Datasheet](https://github.com/johnttaylor/epc/files/13244264/stm32f413zh.pdf)
 
 # Datasheets and Manuals
 #### BCD AP2502 - LCD Backlight Controller Datasheet
@@ -42,7 +42,7 @@
 * [PDF](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
 
 #### STM32F413x Datasheet]
-*
+* [stm32f413zh.pdf](https://github.com/johnttaylor/epc/files/13244264/stm32f413zh.pdf)
 
 #### STM32 Cube IDE User Guide
 * [PDF](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
