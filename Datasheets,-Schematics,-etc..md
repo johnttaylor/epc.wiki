@@ -41,7 +41,7 @@
 #### STM32F4 HAL and low-layer drivers User Manual
 * [PDF](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
 
-#### STM32F413x Datasheet]
+#### STM32F413x Datasheet
 * [stm32f413zh.pdf](https://github.com/johnttaylor/epc/files/13244264/stm32f413zh.pdf)
 
 #### STM32 Cube IDE User Guide
