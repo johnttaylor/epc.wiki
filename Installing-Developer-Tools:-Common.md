@@ -39,13 +39,15 @@ The following tools are required for developing software for the GM6000, and the
 Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install) instructions.
 
 ## Installing Doxygen
-1. Go to the [Doxygen Downloads](https://www.doxygen.nl/download.html) and download the latest **binary distribution for Windows (64-bit version)** install program.
-1. Run the installer and allow the installation program to make changes to your machine.
-1. Accept the license agreement and select **Next.**
-1. Accept the default install options by selecting **Next** on the pages that follow.
-1. Select **Install** and then select **Next**.
-1. Select **Finish**.
-1. Add the path to `doxygen.exe` to the system variables PATH (e.g., `C:\Program Files\doxygen\bin\`).
+1. Go to the [Doxygen > Downloads](https://www.doxygen.nl/download.html) page and download the latest binary distribution for Windows. Later versions, like `doxygen-1.9.•-setup.exe` support 64-bit Windows distributions.
+1. Run the installer, and select *Yes* to allow the installation program to make changes to your machine.
+1. Accept the license agreement and select **Next**.
+1. Accept the default install options by selecting **Next**.
+1. Select **Install**.
+1. Select **Next** and then select **Finish**.
+1. From a command prompt enter `doxygen -v` to verify that Doxygen is installed.
+
+If the installer did not do so, add the path to `doxygen.exe` to the system environment variables Path (e.g., `C:\Program Files\doxygen\bin\`).
 
 **Note:** You will need to install the following tools to use Doxygen:
   * Graphviz &mdash; for drawing directed graphs
