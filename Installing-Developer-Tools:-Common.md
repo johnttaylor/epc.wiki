@@ -75,7 +75,7 @@ If the installer did not do so, add the path to `hhw.exe` to the system environm
    `pip install pexpect`
 
 ## Installing MinGW-w64 Compiler (aka GCC for Windows)
-Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions.
+To isntall the MinGW-w64 compiler, following the [Installing the MinGW Compiler](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) instructions.
 
 ## Installing Visual Studio.
 1. Download the Visual Studio Installer from [here](https://visualstudio.microsoft.com/downloads/) and then launch the installer.
