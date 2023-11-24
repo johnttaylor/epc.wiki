@@ -47,7 +47,7 @@ Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Dev
 1. Select **Next** and then select **Finish**.
 1. From a command prompt enter `doxygen -v` to verify that Doxygen is installed.
 
-If the installer did not do so, add the path to `doxygen.exe` to the system environment variables Path (e.g., `C:\Program Files\doxygen\bin\`).
+If the installer did not do so, add the path to `doxygen.exe` to the system environment variables Path (e.g., "C:\Program Files\doxygen\bin\").
 
 **Note:** You will need to install the following tools to use Doxygen:
   * Graphviz &mdash; for drawing directed graphs
@@ -58,10 +58,11 @@ If the installer did not do so, add the path to `doxygen.exe` to the system envi
 2. Run the installer and accept the default install options
 
 ## Installing the Microsoft Help Compiler
-1. Download the installer from [here](https://www.helpandmanual.com/downloads_mscomp.html) 
-2. Run the installer and accept the default options
-   * You will see a message that you "already have a newer version of HTML Help". **Ignore this message.** This message refers to the run-time components for displaying HTML Help on Windows, and on current computers the existing runtimes are always newer than those in the HTML Help Workshop package.
-3. Verify that the help compiler was added to the command path, i.e. the path should contain `C:\Program Files (x86)\HTML Help Workshop`
+1. Download the [Microsoft HTML Help Workshop compiler](https://www.helpandmanual.com/download/htmlhelp.exe). 
+2. Run the installer and accept the default options. You will see a message that you "already have a newer version of HTML Help". Ignore this message. This message refers to the run-time components for displaying HTML Help on Windows, and on current computers, the existing runtimes will always newer than those in the HTML Help Workshop package.
+1. From a command prompt enter `hhw` to verify that help compiler is installed.
+
+If the installer did not do so, add the path to `hhw.exe` to the system environment variables Path (e.g., "C:\Program Files (x86)\HTML Help Workshop").
 
 ## Installing gcovr
 1. Python library for generating code coverage metrics.  To install run from the terminal window
