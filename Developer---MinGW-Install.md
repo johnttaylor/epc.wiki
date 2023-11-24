@@ -4,13 +4,9 @@
 1. Download and run the latest [MinGW tdm64 installer](https://jmeubank.github.io/tdm-gcc/download/).
 1. Select **Yes** to allow the installer to make changes to your machine.
 1. Select **Create**.
-
 ![image](https://github.com/johnttaylor/epc/assets/10332392/336edadc-d6e2-40be-9dcb-a395b7c38a3a)
-
 1. Select **MinGW-W64/TDM64 (32-bit and 64-bit)** and select **Next**.
-
 ![image](https://github.com/johnttaylor/epc/assets/10332392/c6e6e194-9b29-4d51-92b0-f005ed523b9e)
-
 1. Leave the default installation directory and select **Next**.
  
 Note that the build scripts expect the compiler to be at `c:\TDM-GCC-64`.  If you install the compiler to a different location, you will need to create a symbolic link to the install directory (See [Windows support for symbolic links](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mklink) for additional information.)
