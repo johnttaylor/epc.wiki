@@ -67,15 +67,15 @@ If the installer did not do so, add the path to `hhw.exe` to the system environm
 ## Installing gcovr
 `gcovr` is a Python library for generating code coverage metrics.
 1. To install `gcovr` enter the following in a command prompt window:
-    
-`pip install gcovr`
+   `pip install gcovr`
 
 ## Installing pexepect
-1. Python library that is needed by the `ratt` test tool.  To install run from the terminal window
-   * `pip install pexpect `
+`pexpect` is a Python library that is needed by the automated test tool `ratt`. 
+1. To install `pexpect`enter the following in a command prompt window:
+   `pip install pexpect`
 
 ## Installing MinGW-w64 Compiler (aka GCC for Windows)
-Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions
+Click [here](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) for install instructions.
 
 ## Installing Visual Studio.
 1. Download the Visual Studio Installer from [here](https://visualstudio.microsoft.com/downloads/) and then launch the installer.
