@@ -5,7 +5,7 @@
 1. Select **Yes** to allow the installer to make changes to your machine.
 1. Select **Create**. 
 
-![image](https://github.com/johnttaylor/epc/assets/10332392/336edadc-d6e2-40be-9dcb-a395b7c38a3a)
+![](https://github.com/johnttaylor/epc/assets/10332392/336edadc-d6e2-40be-9dcb-a395b7c38a3a)
 
 1. Select **MinGW-W64/TDM64 (32-bit and 64-bit)** and select **Next**.
 ![image](https://github.com/johnttaylor/epc/assets/10332392/c6e6e194-9b29-4d51-92b0-f005ed523b9e)
