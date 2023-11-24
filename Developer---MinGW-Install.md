@@ -19,3 +19,8 @@ Note that the build scripts expect the compiler to be at `c:\TDM-GCC-64`.  If yo
 
 ![image](https://github.com/johnttaylor/epc/assets/10332392/c27c89a3-12b3-4482-921a-4671a32c4432)
 
+1. Select **Next** and then select **Finish**.
+
+1. In a command prompt window enter `gcc-v` to verify the compiler installed correctly.
+
+
