@@ -1,7 +1,7 @@
 ## MinGW-w64 Compiler (aka GCC for Windows)
 **Note**: The TDM build of the MinGW compiler is used because the build supports building both 32-bit and 64-bit applications using a single toolchain.
 
-1. Download and run the latest [MinGW `tdm64` installer](https://jmeubank.github.io/tdm-gcc/download/).
+1. Download and run the latest [MinGW tdm64 installer](https://jmeubank.github.io/tdm-gcc/download/).
 1. Select **Yes** to allow the installer to make changes to your machine.
 1. Select **Create**.
    ![image](https://github.com/johnttaylor/epc/assets/10332392/336edadc-d6e2-40be-9dcb-a395b7c38a3a)
