@@ -40,7 +40,7 @@ Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Dev
 
 ## Installing Doxygen
 1. Go to the [Doxygen > Downloads](https://www.doxygen.nl/download.html) page and download the latest binary distribution for Windows. Later versions, like `doxygen-1.9.•-setup.exe` support 64-bit Windows distributions.
-1. Run the installer, and select *Yes* to allow the installation program to make changes to your machine.
+1. Run the installer, and select **Yes** to allow the installation program to make changes to your machine.
 1. Accept the license agreement and select **Next**.
 1. Accept the default install options by selecting **Next**.
 1. Select **Install**.
@@ -54,7 +54,7 @@ If the installer did not do so, add the path to `doxygen.exe` to the system envi
   * Microsoft Help Compiler &mdash; for compiling all of the HTML pages into a single `.chm` Windows help file.
 
 ## Installing Graphviz
-1. Download Graphviz from [here](https://graphviz.org/download/) 
+1. Download the latest 64-bit [Graphviz installer](https://graphviz.org/download/). 
 2. Run the installer and accept the default install options
 
 ## Installing the Microsoft Help Compiler
