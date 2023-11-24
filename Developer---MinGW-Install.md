@@ -13,7 +13,7 @@
 
 1.  Leave the default installation directory and select **Next**.
 
-    Note that the build scripts expect the compiler to be at `c:\TDM-GCC-64`.  If you install the compiler to a different location, you will need to create a symbolic link to the install directory (See [Windows support for symbolic links](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mklink) for additional information.)
+    **Note**: The build scripts expect the compiler to be at `c:\TDM-GCC-64`.  If you install the compiler to a different location, you will need to create a symbolic link to the install directory (See [Windows support for symbolic links](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/mklink) for additional information.)
 
     ![image](https://github.com/johnttaylor/epc/assets/10332392/3b295d6b-c0bb-46d7-8c86-ace0210b9eaf)
 
