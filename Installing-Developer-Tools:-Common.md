@@ -65,8 +65,10 @@ If the installer did not do so, add the path to `doxygen.exe` to the system envi
 If the installer did not do so, add the path to `hhw.exe` to the system environment variables Path (e.g., "C:\Program Files (x86)\HTML Help Workshop").
 
 ## Installing gcovr
-1. Python library for generating code coverage metrics.  To install run from the terminal window
-   * `pip install gcovr`
+`gcovr` is a Python library for generating code coverage metrics.
+1. To install `gcovr` enter the following in a command prompt window:
+    
+`pip install gcovr`
 
 ## Installing pexepect
 1. Python library that is needed by the `ratt` test tool.  To install run from the terminal window
