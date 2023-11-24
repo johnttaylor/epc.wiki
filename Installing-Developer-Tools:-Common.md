@@ -78,7 +78,7 @@ If the installer did not do so, add the path to `hhw.exe` to the system environm
 To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install) instructions.
 
 ## Installing Visual Studio.
-1. Download the Visual Studio Installer from [here](https://visualstudio.microsoft.com/downloads/) and then launch the installer.
+1. Download and run the latest [Visual Studio Community Installer](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&passive=false&cid=2030).
 
 1. At minimum, the following options should be selected:
    * .NET desktop development
