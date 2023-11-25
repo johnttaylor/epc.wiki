@@ -79,8 +79,10 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 
 ## Installing Visual Studio.
 1. Download and run the latest [Visual Studio Community Installer](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&passive=false&cid=2030).
+1. Select **Yes** to allow the Visual Studio Installer to make changes to your machine.
+1. Select **Continue**.
+1. From the Workloads tab select the following:
 
-1. At minimum, the following options should be selected:
    * .NET desktop development
      
      ![image](https://github.com/johnttaylor/epc/assets/10332392/f138f3a5-80d8-4c72-a99b-86324094eb1c)
@@ -88,4 +90,6 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
    * Desktop developmment with C++
 
      ![image](https://github.com/johnttaylor/epc/assets/10332392/eb93afb4-8d7f-48ec-9d65-99336c16e610)
+
+1. Select **Install**.
 
