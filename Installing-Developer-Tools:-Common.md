@@ -93,4 +93,6 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 
 1. Select **Install**.
 1. After the installation completes, click **OK**.
+1. In a command prompt window, enter `dotnet /version` to verify the installation completed successfully.
+
 
