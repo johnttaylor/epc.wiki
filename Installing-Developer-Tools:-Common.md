@@ -98,3 +98,6 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 <!---
 If you are installing on a virtual machine, now is the time to clone this VM. Or, if the hardware of your development machine and build machine are similar enough, you might be able to image this machine and restore it to your other machine.
 -->
+
+![image](https://github.com/johnttaylor/epc/assets/67554839/6bf23197-6b28-456c-a1f7-267ca4f50626)
+
