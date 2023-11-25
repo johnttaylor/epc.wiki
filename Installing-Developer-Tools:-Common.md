@@ -92,4 +92,5 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
      ![image](https://github.com/johnttaylor/epc/assets/10332392/eb93afb4-8d7f-48ec-9d65-99336c16e610)
 
 1. Select **Install**.
+1. After the installation completes, click **OK**.
 
