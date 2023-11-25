@@ -95,4 +95,6 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 1. After the installation completes, click **OK**.
 1. In a command prompt window, enter `dotnet --version` to verify the installation completed successfully.
 
-
+<!---
+If you are installing on a virtual machine, now is the time to clone this VM. Or, if the hardware of your development machine and build machine are similar enough, you might be able to image this machine and restore it to your other machine.
+-->
