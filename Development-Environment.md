@@ -27,6 +27,7 @@ The configuration of the build machine and the developer machine share some comm
 |pexepec|pexepec|
 |MinGW-w64 Compiler|MinGW-w64 Compiler|
 |Visual Studio|Visual Studio|
+|[7-Zip]|7-Zip|
 ||Jenkins|
 ||Cloc|
 ||7-Zip|
