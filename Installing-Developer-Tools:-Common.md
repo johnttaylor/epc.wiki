@@ -99,7 +99,7 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 ## Installing 7-Zip
 7 Zip is used to package up build artifacts into ZIP files. While it is technically not required to be installed on the developer machine, it is still a very handy tool to have available.
  
-1. Download the latest [64-bit 7-zip](https://www.7-zip.org/download.html) installer.
+1. Download the latest [64-bit 7-Zip](https://www.7-zip.org/download.html) installer.
 1. Run the installer and accept the default options.
 1. Add the 7-Zip directory (e.g. `C:\Program Files\7-Zip`) to the Windows command path 
 
