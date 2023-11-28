@@ -9,6 +9,7 @@ The following tools are required for developing software for the GM6000, and the
 * [pexpect](#installing-pexepect)
 * [MinGW-w64 Compiler (aka GCC for Windows)](#installing-mingw-w64-compiler-aka-gcc-for-windows)
 * [Visual Studio](#installing-visual-studio)
+* [7-Zip](#installing-7-zip)
 
 **Note**: Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
@@ -94,6 +95,14 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 1. Select **Install**.
 1. After the installation completes, click **OK**.
 1. In a command prompt window, enter `dotnet --version` to verify the installation completed successfully.
+
+## Installing 7-Zip
+7 Zip is used to package up build artifacts into ZIP files. While it is technically not required to be installed on the developer machine, it is still a very handy tool to have available.
+ 
+1. Download the [7-zip](https://www.7-zip.org/download.html) installer.
+1. Run the installer and accept the default options.
+1. Add the 7-Zip directory (e.g. `C:\Program Files\7-Zip`) to the Windows command path 
+
 
 <!---
 If you are installing on a virtual machine, now is the time to clone this VM. Or, if the hardware of your development machine and build machine are similar enough, you might be able to image this machine and restore it to your other machine.
