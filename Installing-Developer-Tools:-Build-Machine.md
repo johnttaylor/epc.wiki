@@ -18,12 +18,5 @@ Click [here](https://github.com/johnttaylor/epc/wiki/All-Thinks-Jenkins) for ins
 
 **NOTE:** Cloc is **not** required for the local developer environment.
 
-## 7-Zip
-7 Zip is used to package up build artifacts into ZIP files. 
-1. Download the installer from [here](https://www.7-zip.org/download.html)
-2. Run the installer and accept the default options.
-3. Add the 7-Zip directory (e.g. `C:\Program Files\7-Zip`) to the Windows command path 
 
-
-**NOTE:** 7-Zip is **not** required for the local developer environment.
 
