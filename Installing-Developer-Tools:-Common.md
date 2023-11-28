@@ -102,7 +102,7 @@ To install the MinGW-w64 compiler, follow the [Installing the MinGW Compiler](ht
 1. Download the latest [64-bit 7-Zip](https://www.7-zip.org/download.html) installer.
 1. Run the installer and accept the default options.
 1. Add the 7-Zip directory (e.g. `C:\Program Files\7-Zip`) to the Windows command path 
-
+1. In a command prompt window, enter `7z -h` to verify the installation completed successfully.
 
 <!---
 If you are installing on a virtual machine, now is the time to clone this VM. Or, if the hardware of your development machine and build machine are similar enough, you might be able to image this machine and restore it to your other machine.
