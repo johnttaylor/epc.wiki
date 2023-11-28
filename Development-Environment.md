@@ -30,7 +30,6 @@ The configuration of the build machine and the developer machine share some comm
 |[ 7-Zip ]|7-Zip|
 ||Jenkins|
 ||Cloc|
-||7-Zip|
 |STM32 Cube IDE||
 |STM32 Cube MX||
 |Outcast||
