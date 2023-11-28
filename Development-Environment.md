@@ -31,7 +31,6 @@ The configuration of the build machine and the developer machine share some comm
 |Visual Studio|Visual Studio|
 ||Jenkins|
 ||Cloc|
-||7-Zip|
 |STM32 Cube IDE||
 |STM32 Cube MX||
 |Outcast||
