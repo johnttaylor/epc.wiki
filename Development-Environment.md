@@ -37,7 +37,9 @@ The configuration of the build machine and the developer machine share some comm
 |Segger Ozone Debugger||
 |Segger SystemView||
 |[Cadifra UML Editor]||
-
+|[Putty]||
+|[Tera Term]|
+|
 ## Next Steps
 * [Installing Developer Tools: Common](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Common)
 * [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Build-Machine) 
