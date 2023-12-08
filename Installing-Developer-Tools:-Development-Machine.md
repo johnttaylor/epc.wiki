@@ -8,6 +8,8 @@ In addition to the [common developer tools](https://github.com/johnttaylor/epc/w
 * [Segger SystemView](#segger-systemview)
 * [Cadifra UML Editor](#cadifra-uml-editor)
 * [SinelaboreRT UML State Diagrams](#sinelaborert-uml-state-diagrams)
+* [Putty](#putty)
+* [Tera Term](#tera-term)
 
 **NOTE:** Refer to the [canonical tool version page](https://github.com/johnttaylor/epc/wiki/Tools) for the required version of each tool being installed.
 
@@ -70,3 +72,13 @@ The SinelaboreRT application auto-generates code for State Machines that where d
 1. Download SinelaboreRT from [here](https://www.sinelabore.de/doku.php/start).
 1. Follow the instruction on the web page for installing SinelaboreRT.  There are two options for installing under Windows.
 1. Place the purchased license file in the same directory as the `codegen.jar` JAR file.
+
+## Putty
+1. Download the latest [64-bit Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) installer.
+1. Run the installer.
+1. Select all the defaults.
+
+## Tera Term
+1. Download the latest version of [Tera Term](https://github.com/TeraTermProject/teraterm/releases/tag/v5.0) from the Assets section at the bottom of the main github repo page.
+1. Run the installer.
+1. Select all the defaults.
