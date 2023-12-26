@@ -44,6 +44,10 @@
 #### STM32F413x Datasheet
 * [stm32f413zh.pdf](https://github.com/johnttaylor/epc/files/13244264/stm32f413zh.pdf)
 
+#### STM32F413x Reference Manual
+* [rm0430-stm32f413423-advanced-armbased-32bit-mcus-stmicroelectronics.pdf](https://github.com/johnttaylor/epc/files/13773019/rm0430-stm32f413423-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
+
+
 #### STM32 Cube IDE User Guide
 * [PDF](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
 
