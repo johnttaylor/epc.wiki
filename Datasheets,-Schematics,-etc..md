@@ -17,6 +17,7 @@
 * [STM32 Nucleo-144 Boards (F413ZH) User Manual](https://github.com/johnttaylor/epc/files/13233025/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)
 * [STM32F4 HAL and low-layer drivers User Manual](https://www.st.com/resource/en/user_manual/um1725-description-of-stm32f4-hal-and-lowlayer-drivers-stmicroelectronics.pdf)
 * [STM32F413x Datasheet](https://github.com/johnttaylor/epc/files/13244264/stm32f413zh.pdf)
+* [STM32F413x Reference Manual](https://github.com/johnttaylor/epc/files/13773019/rm0430-stm32f413423-advanced-armbased-32bit-mcus-stmicroelectronics.pdf)
 
 # Datasheets and Manuals
 #### BCD AP2502 - LCD Backlight Controller Datasheet
