@@ -3,7 +3,7 @@
 | :---------: | :-----: | :--: | :------: |
 | 2 | PB8 | out | PWM LCD Backlight |
 | 4 | PB9 | out | PWM RGB-LED: RED |
-| 6 | --- | --- | not-used |
+| 6 | --- | --- | not-used (because the default solder-bridge ties AVref to VDD). |
 | 8 | --- | GND | Ground |
 | 10 | PA5 | out | SCLK for the LCD Controller|
 | 12 | PA6 | out | CS for the LCD Controller|
