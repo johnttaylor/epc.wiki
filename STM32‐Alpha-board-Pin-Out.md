@@ -31,6 +31,7 @@
 ## CN9 Header
 | Header Pin# | MCU Pin | Type | Function |
 | :---------: | :-----: | :--: | :------: |
+| 1 | PA0 | ain | thermistor |
 | 19 | PF1 | out | SCLK I2C |
 | 21 | PF0| bi-directional | DATA I2C |
 | 23| --- | GND | Ground |
