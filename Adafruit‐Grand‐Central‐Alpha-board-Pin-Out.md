@@ -3,7 +3,7 @@
 | :---------: | :-----: | :---------: | :--: | :------: |
 | SCL | PB21 | PIN_WIRE_SCL | out | SCLK I2C |
 | SDA | PB20| PIN_WIRE_SDA | bi-directional | DATA I2C |
-| AREF | PA03 | --- | Analog Reference | Not-Used |
+| AREF | PA03 | --- | Analog Reference | **Not-Used** (the internal VDDANA 3.3V is used instead). |
 | GND | --- | ---| GND | Ground |
 | 12 | PB00 | PIN_BUTTON_A | in | Input Button A |
 | 11 | PB23 | PIN_BUTTON_B | in | Input Button B |
@@ -27,4 +27,8 @@
 | 52 | PD09 | PIN_SPI_SCK | out | SCLK for the LCD Controller |
 | 53 | PD10 | PIN_CS_LCD | out| CS to the LCD Controller |
 
+## ANALOGL Header (Analog Pins 0-7)
+| Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
+| :---------: | :-----: | :---------: | :--: | :------: |
+| 0 | PA02 | PIN_ONBOARD_IDT | ain| Thermistor |
 
