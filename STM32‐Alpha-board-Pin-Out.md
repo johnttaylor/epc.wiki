@@ -21,8 +21,8 @@
 | 9 | PF14 | in | Input Button Y |
 | 10 | ---| --- | not-used |
 | 12 | PF13| out | Reset LCD Controller |
+| 19 | PD13 | out | Fan PWM  |
 | 21 | PD12 | out | Heater PWM  |
-| 23 | PD13 | out | Fan PWM  |
 
 ## CN8 Header
 | Header Pin# | MCU Pin | Type | Function |
