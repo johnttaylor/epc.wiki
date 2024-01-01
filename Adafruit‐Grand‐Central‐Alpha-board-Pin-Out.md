@@ -29,8 +29,8 @@
 ## UART Header (Digital Pins 14-21)
 | Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
-| 18 | PB12 | PIN_HEATER_PWM | out | Heater PWM |
-| 19 | PB13 | PIN_FAN_PWM | out | Fan PWM |
+| 18 | PB12 | PIN_PWM_HEATER | out | Heater PWM |
+| 19 | PB13 | PIN_PWM_FAN | out | Fan PWM |
 
 ## ANALOGL Header (Analog Pins 0-7)
 | Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
