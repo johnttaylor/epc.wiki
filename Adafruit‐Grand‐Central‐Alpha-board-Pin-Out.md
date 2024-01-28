@@ -5,10 +5,10 @@
 | SDA | PB20| PIN_WIRE_SDA | bi-directional | DATA I2C |
 | AREF | PA03 | --- | Analog Reference | **Not-Used** (the internal VDDANA 3.3V is used instead). |
 | GND | --- | ---| GND | Ground |
-| 12 | PB00 | PIN_BUTTON_A | in | Input Button A |
-| 11 | PB23 | PIN_BUTTON_B | in | Input Button B |
-| 10 | PB22 | PIN_BUTTON_X | in | Input Button X |
-| 9 | PB02 | PIN_BUTTON_Y | in | Input Button Y |
+| 12 | PB00 | PIN_BUTTON_A | in | Input Button A (asserted:=0V)|
+| 11 | PB23 | PIN_BUTTON_B | in | Input Button B (asserted:=0V)|
+| 10 | PB22 | PIN_BUTTON_X | in | Input Button X (asserted:=0V)|
+| 9 | PB02 | PIN_BUTTON_Y | in | Input Button Y (asserted:=0V)|
 
 ## IOL Header (Digital Pins 7-0)
 | Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
