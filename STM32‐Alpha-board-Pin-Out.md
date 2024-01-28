@@ -15,14 +15,15 @@
 ## CN10 Header
 | Header Pin# | MCU Pin | Type | Function |
 | :---------: | :-----: | :--: | :------: |
-| 2 | PF13| in | Input Button A |
-| 4 | PE9 | in | Input Button B |
-| 6 | PF11 | in | Input Button X |
-| 9 | PF14 | in | Input Button Y |
+| 2 | PF13| in | Input Button A (asserted:=0V)|
+| 4 | PE9 | in | Input Button B (asserted:=0V)|
+| 6 | PF11 | in | Input Button X (asserted:=0V)|
+| 9 | PF14 | in | Input Button Y (asserted:=0V)|
 | 10 | ---| --- | not-used |
 | 12 | PF13| out | Reset LCD Controller |
 | 19 | PD13 | out | Fan PWM  |
 | 21 | PD12 | out | Heater PWM  |
+| 23 | PD11 | in | HW Safety Limit Tripped (asserted:=0V)  |
 
 ## CN8 Header
 | Header Pin# | MCU Pin | Type | Function |
