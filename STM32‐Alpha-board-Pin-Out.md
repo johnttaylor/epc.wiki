@@ -18,7 +18,7 @@
 | 2 | PF13| in | Input Button A (asserted:=0V)|
 | 4 | PE9 | in | Input Button B (asserted:=0V)|
 | 6 | PF11 | in | Input Button X (asserted:=0V)|
-| 9 | PF14 | in | Input Button Y (asserted:=0V)|
+| 8 | PF14 | in | Input Button Y (asserted:=0V)|
 | 10 | ---| --- | not-used |
 | 12 | PF13| out | Reset LCD Controller |
 | 19 | PD13 | out | Fan PWM  |
