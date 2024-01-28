@@ -20,12 +20,6 @@
 | 3 | PC19 | PIN_PWM_LED_BLUE | out | PWM RGB-LED: BLUE |
 | 2 | PC18 | PIN_PWM_LCD_BACKLIGHT | out | PWM LCD Backlight |
 
-## IOL Header (Digital Pins 7-0)
-| Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
-| :---------: | :-----: | :---------: | :--: | :------: |
-| 7 | PD21 | PIN_RESET_LCD | out | Reset LCD Controller |
-| 6 | PD20 | PIN_DC_LCD | out | DC for the LCD Controller |
-
 ## UART Header (Digital Pins 14-21)
 | Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
 | :---------: | :-----: | :---------: | :--: | :------: |
