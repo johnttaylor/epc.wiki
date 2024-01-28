@@ -9,6 +9,7 @@
 | 11 | PB23 | PIN_BUTTON_B | in | Input Button B (asserted:=0V)|
 | 10 | PB22 | PIN_BUTTON_X | in | Input Button X (asserted:=0V)|
 | 9 | PB02 | PIN_BUTTON_Y | in | Input Button Y (asserted:=0V)|
+| 8 | PB18 | PIN_HW_SAFETY | in | HW Safety Limit Tripped (asserted:=0V)|
 
 ## IOL Header (Digital Pins 7-0)
 | Header Pin | MCU Pin | Arduino/BSP Symbol |Type | Function |
