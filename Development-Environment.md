@@ -24,10 +24,10 @@ The configuration of the build machine and the developer machine share some comm
 |Graphviz|Graphviz|
 |Microsoft Help Compiler|Microsoft Help Compiler|
 |gcovr|gcovr|
-|pexepec|pexepec|
+|pexpect|pexpect|
 |MinGW-w64 Compiler|MinGW-w64 Compiler|
 |Visual Studio|Visual Studio|
-|[ 7-Zip ]|7-Zip|
+|[7-Zip]|7-Zip|
 ||Jenkins|
 ||Cloc|
 |STM32 Cube IDE||
@@ -36,6 +36,7 @@ The configuration of the build machine and the developer machine share some comm
 |Segger J-Link tools||
 |Segger Ozone Debugger||
 |Segger SystemView||
+|[Sinelabore]||
 |[Cadifra UML Editor]||
 |[Putty]||
 |[Tera Term]|
