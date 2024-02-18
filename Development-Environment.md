@@ -36,7 +36,7 @@ The configuration of the build machine and the developer machine share some comm
 |Segger J-Link tools||
 |Segger Ozone Debugger||
 |Segger SystemView||
-|[Sinelabore]||
+|[SinelaboreRT]||
 |[Cadifra UML Editor]||
 |[Putty]||
 |[Tera Term]|
