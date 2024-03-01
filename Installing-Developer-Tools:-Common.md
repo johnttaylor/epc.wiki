@@ -2,6 +2,7 @@ The following tools are required for developing software for the GM6000, and the
 
 * [Python](#installing-python)
 * [Git](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install)
+* [GNU Tools for Windows](#installing-gnu-tools)
 * [Doxygen](#installing-doxygen)
 * [Graphviz](#installing-graphviz)
 * [Microsoft Help Compiler](#installing-the-microsoft-help-compiler)
@@ -38,6 +39,11 @@ The following tools are required for developing software for the GM6000, and the
 
 ## Installing Git
 Here are the [Developer Git Install](https://github.com/johnttaylor/epc/wiki/Developer-GIT-Install) instructions.
+
+## Installing GNU tools
+For Windows host, the basic GNU tools (e.g. `ls`, `rm`, `grep`, etc.) need to be installed.  These tools are installed as part of the Windows GIT Client software. To 'enable' these tool add the GIT Client's '`usr\bin`' directory to the command path.  If you installed GIT in the default location, then add the following directory to the command path.
+
+  * `C:\Program Files\Git\usr\bin`
 
 ## Installing Doxygen
 1. Go to the [Doxygen > Downloads](https://www.doxygen.nl/download.html) page and download the latest binary distribution for Windows. Later versions, like `doxygen-1.9.•-setup.exe` support 64-bit Windows distributions.
