@@ -1,5 +1,6 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
+    * [Hardware Parts](https://github.com/johnttaylor/epc/wiki/Hardware-Parts-List)
     * [Alpha (STM32) Board Pin Out](https://github.com/johnttaylor/epc/wiki/STM32‐Alpha-board-Pin-Out)
     * [Alpha (Atmel) Board Pin Out](https://github.com/johnttaylor/epc/wiki/Adafruit‐Grand‐Central‐Alpha-board-Pin-Out)
     * [Temperature Circuit for "pancake board"](https://github.com/johnttaylor/epc/wiki/Temperature-Circuit)
