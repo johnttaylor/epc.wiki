@@ -7,4 +7,4 @@
   * [Sparkfun](https://www.sparkfun.com/) [64K EEPROM](https://www.sparkfun.com/products/18355)
 * Temperature sensor: 10K 3950 Ohm NTC Thermistor 
   * From [Amazon](https://www.amazon.com/KOKISO-Thermistor-Temperature-Precision-Conditioner/dp/B0B4WYJD86/ref=sr_1_4?crid=J9ZW4ZSC6IJV&dib=eyJ2IjoiMSJ9.TkOQsAxuFA2zhxs-Y6X22NXBgK9liYbwa8iLKYZ6fPGNrYJYXNHFdOGOuSSJcPKZb5XYHodOmehWua6QvyEiwIiDJZ3cFqrb82MfFWw2YIsRhUvRXW8il0-v2hzcskGX1S62-VpFk9ebwe3DiuYW8VLC6VsgWW7hUY9jZrBEeGw4b3NLF6M3G_6zmDnkOUzacBlOnOqLtCsmJ9lW4KRtpYuly3ajMPFdJRT8OSxzbweB5FI9XYF9Sodiqly9uGU-DfwxdEj034VRA5reY9EaAfbiAx4k36hDAXS4-tHcZIw.VA3rotdOtxUBFtg3eqNnUk7KzJncPHZMoIgMiXyLoJg&dib_tag=se&keywords=10K+3950+Ohm+NTC+Thermistor+Temperature&qid=1711292577&s=industrial&sprefix=%2Cindustrial%2C434&sr=1-4)
-* 10K Ohm resistor (for the temperature circuit)
+* 10K Ohm resistor (for the [temperature circuit](https://github.com/johnttaylor/epc/wiki/Temperature-Circuit))
