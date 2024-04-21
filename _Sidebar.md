@@ -1,5 +1,6 @@
 [Home](https://github.com/johnttaylor/epc/wiki/Home)
   * [GM6000](https://github.com/johnttaylor/epc/wiki/GM6000)
+    * [Doxygen Output](https://github.com/johnttaylor/epc/wiki/Doxygen-Output)
     * [Hardware Block Diagram](https://github.com/johnttaylor/epc/wiki/Hardware-Block-Diagram)
     * [Hardware Parts](https://github.com/johnttaylor/epc/wiki/Hardware-Parts-List)
     * [Alpha (STM32) Board Pin Out](https://github.com/johnttaylor/epc/wiki/STM32‐Alpha-board-Pin-Out)
