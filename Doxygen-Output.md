@@ -1,1 +1,0 @@
-The latest Doxygen output (from the `main` branch) is available [here](https://johnttaylor.github.io/epc/)
