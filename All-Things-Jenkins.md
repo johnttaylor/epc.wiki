@@ -1,3 +1,5 @@
+### Note: I have retired my Jenkins server and have switched to using GitHub Actions.  That said, the following pages are still 'valid' with respect to setting up a simple Jenkins server.
+
 Install, configuration, job construction, etc for the Jenkins CI build server
 
 * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
