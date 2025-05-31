@@ -19,6 +19,7 @@
     * [Installing Developer Tools: Build Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Build-Machine) 
     * [Installing Developer Tools: Development Machine](https://github.com/johnttaylor/epc/wiki/Installing-Developer-Tools:-Development-Machine)
   * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
+  * [GitHub Actions](https://github.com/johnttaylor/epc/wiki/Git-Actions-CI)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Things-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
     * [Jenkins Linux Agent Setup](https://github.com/johnttaylor/epc/wiki/Jenkins---Linux-Agent-Setup)
