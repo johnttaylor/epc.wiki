@@ -18,6 +18,7 @@
       * [MinGW Install](https://github.com/johnttaylor/epc/wiki/Developer---MinGW-Install)
     * [Install Local Tools](https://github.com/johnttaylor/epc/wiki/Developer---Install-Local-Tools)
   * [Tools](https://github.com/johnttaylor/epc/wiki/Tools)
+  * [GitHub Actions](https://github.com/johnttaylor/epc/wiki/Git-Actions-CI)
   * [Jenkins](https://github.com/johnttaylor/epc/wiki/All-Things-Jenkins)
     * [Jenkins Install for Windows](https://github.com/johnttaylor/epc/wiki/Jenkins---Install-for-Windows)
     * [Jenkins Credentials](https://github.com/johnttaylor/epc/wiki/Jenkins---Credentials)    
