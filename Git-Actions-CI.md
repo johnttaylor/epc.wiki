@@ -2,6 +2,7 @@ I have switched from using a on-premise build server running [Jenkins](https://w
 
 ## Pros
 - Relatively low barrier to entry assuming you have some exposure to basic CI concepts
+  - Or said another way, you don't have to expert/experienced DevOps engineer to get the basics up and running.
 - Workflows use [YAML syntax](https://learnxinyminutes.com/yaml/) which is easy to learn
 - For open source projects, GitHub provides hosted virtual machines to run workflows
   - GitHub Actions also support self-hosted machines as well
