@@ -7,7 +7,7 @@ I have switched from using a on-premise build server running [Jenkins](https://w
   - GitHub Actions also support self-hosted machines as well
 - Seamless integration with GitHub (as opposed to using a tool like [Jenkins](https://www.jenkins.io/))
 - Users can create their own GitHub Actions
-  - Large community of shared Git Actions (e.g. a quick search turned up a Git Action to load the MinGW compiler on a Windows runner)
+  - Large community of shared Git Actions (e.g. a quick search turned up a Git Action to install Doxygen and Graphviz on the runner)
 - Newer technology/paradigm than "older" tools like Jenkins
   - For example, "out-of-the-box" solutions for handling repository permissions, security tokens, etc.
 
@@ -31,6 +31,7 @@ I have switched from using a on-premise build server running [Jenkins](https://w
           git config --global core.safecrlf false
       - uses: actions/checkout@v2
   ```
+- Generating the code coverage report was challenging.  With Jenkins, its Cobertura plug-in made creating the code coverage report simple, especially with respect to consolidating all of the individual unit test coverage report files into a single report file.  I did not find any examples of for a 'Cobertura git action" with C++ code - so I ended up using [ReportGenerator](https://github.com/danielpalme/ReportGenerator-GitHub-Action).  Using ReportGenerator, required 'me' generate a single consolidated code coverage report.  There where several options - but I settled on using `gcovr` native ability to consolidate JSON reports.  This lead to updates to the `tca.py` utility script that repo's build scripts use when generating code coverage reports. 
 - I had to setup Branch Rules (*Require a pull request before merging*, *Require approvals*, and *Require status checks to pass before merging*) in order to trigger my workflow for PRs.  
   - I was surprised that had enable *Require approvals* - but it wouldn't work without it checked.  When you are a team of one - this is silly - but GitHub allows you bypass the rule on the PR page if you are an admin user.
   
